@@ -305,7 +305,7 @@
     "category_it": "Pannelli decorativi",
     "category_en": "Decorative Panels",
     "category_fr": "Panneaux décoratifs",
-    "dimensions": "Da misurare",
+    "dimensions": "Pannello grande: H 275 × L 220 cm; pannelli piccoli: H 275 × L 80 cm ciascuno",
     "description_it": "Insieme decorativo composto da cinque pannelli dipinti, costituito da un grande pannello centrale e quattro elementi laterali più stretti, originariamente concepiti per l’inserimento in porte, boiserie o rivestimenti decorativi.\n\nI pannelli sono realizzati con la tecnica del succo d’erba o tempera magra e raffigurano raffinati paesaggi di gusto romantico, con alberi, vegetazione, corsi d’acqua e vedute campestri. Le composizioni sono eseguite prevalentemente nei toni del verde, del bruno e dell’azzurro, su un delicato fondo grigio-verde.\n\nOgni scena è racchiusa entro un’elegante cornice ornamentale dipinta, caratterizzata da volute, elementi vegetali e decori di gusto rocaille. I quattro pannelli verticali, stretti e slanciati, creano una piacevole continuità decorativa, mentre il pannello di maggiori dimensioni presenta una veduta paesaggistica più ampia e articolata.\n\nL’insieme, di notevole impatto scenografico e dalle dimensioni monumentali, è particolarmente adatto alla realizzazione di una boiserie, all’inserimento in porte o armadiature oppure all’utilizzo dei singoli pannelli come elementi decorativi a parete.",
     "description_en": "Set of five hand-painted decorative panels: one monumental lake landscape and four narrow vertical panels originally used as decorative doors, all with coordinated landscapes and trompe-l'œil ornamental borders.",
     "description_fr": "Ensemble de cinq panneaux décoratifs peints à la main : un grand paysage lacustre et quatre panneaux verticaux étroits, autrefois utilisés comme portes, avec bordures en trompe-l’œil.",
@@ -334,7 +334,7 @@
       },
       {
         "label": "Tecnica",
-        "value": "pittura decorativa su pannello"
+        "value": "succo d’erba / tempera magra su pannello"
       },
       {
         "label": "Soggetto",
@@ -1632,21 +1632,25 @@
   "A032": {
     "category_key": "silver",
     "title_it": "Servizio da tè e caffè in argento 800 – 5 pezzi",
-    "title_en": "Servizio da tè e caffè in argento con vassoio – 5 pezzi",
-    "title_fr": "Servizio da tè e caffè in argento con vassoio – 5 pezzi",
+    "title_en": "800 Silver Tea and Coffee Service – 5 Pieces",
+    "title_fr": "Service à thé et à café en argent 800 – 5 pièces",
     "category_it": "Argenti",
     "category_en": "Argenti",
     "category_fr": "Argenti",
     "dimensions": "Da misurare",
     "description_it": "Elegante servizio italiano da tè e caffè in argento 800, composto da cinque elementi coordinati caratterizzati da forme classiche, superfici lucide e proporzioni armoniose.\n\nIl servizio comprende una caffettiera alta, una teiera, una lattiera e due contenitori con coperchio, tutti realizzati secondo un disegno unitario. Le caffettiere presentano corpi bombati, piedi circolari modanati, becchi elegantemente ricurvi e coperchi sormontati da piccoli pomoli ornamentali.\n\nI manici scuri, realizzati in materiale isolante da verificare, creano un raffinato contrasto con la brillantezza dell'argento e permettono la presa degli elementi destinati alle bevande calde.\n\nI contenitori con coperchio sono impreziositi da piccoli manici laterali lavorati e riprendono le forme arrotondate e le modanature dell'intero servizio.\n\nSono visibili il punzone “800”, indicativo del titolo dell'argento, e ulteriori marchi numerici e di fabbricazione da identificare con precisione.\n\nIl servizio si distingue per l'eleganza delle proporzioni e per l'ottimo effetto decorativo delle superfici in argento lucidato.",
-    "description_en": "Servizio composto da caffettiera, teiera, lattiera, zuccheriera con coperchio e vassoio ovale. Argento massiccio dichiarato; punzoni, titolo e peso complessivo da verificare.",
-    "description_fr": "Servizio composto da caffettiera, teiera, lattiera, zuccheriera con coperchio e vassoio ovale. Argento massiccio dichiarato; punzoni, titolo e peso complessivo da verificare.",
+    "description_en": "Elegant Italian tea and coffee service in 800 silver, comprising five coordinated pieces: a coffee pot, a teapot, a milk jug and two lidded containers.",
+    "description_fr": "Élégant service italien à thé et à café en argent 800, composé de cinq éléments coordonnés : une cafetière, une théière, un pot à lait et deux récipients à couvercle.",
     "images": [
       "assets/images/A032/A032-01.webp",
       "assets/images/A032/A032-02.webp"
     ],
     "status": "available",
     "specs_it": [
+      {
+        "label": "Composizione",
+        "value": "1 caffettiera, 1 teiera, 1 lattiera, 2 contenitori con coperchio"
+      },
       {
         "label": "Materiale",
         "value": "argento 800; manici in materiale scuro da verificare"
@@ -1760,7 +1764,7 @@
     "category_it": "Argenti",
     "category_en": "Argenti",
     "category_fr": "Argenti",
-    "dimensions": "Da misurare",
+    "dimensions": "H 33 cm; diametro massimo 24 cm; diametro base 14,5 cm",
     "description_it": "Importante vaso decorativo in argento, caratterizzato da una ricca lavorazione a sbalzo e cesello di gusto classico.\n\nIl corpo, ampio e sagomato, è scandito da riserve ornate da elaborati motivi floreali e vegetali in rilievo, alternati a volute e foglie d’acanto. Il collo si apre in un’elegante bocca svasata con profilo mosso e ondulato.\n\nLa base circolare, particolarmente elaborata, presenta una successione di elementi baccellati e motivi fogliacei che riprendono la decorazione del corpo e conferiscono all’insieme un aspetto ricco e monumentale.\n\nUn oggetto di forte presenza decorativa, interessante sia come elemento d’arredo sia per una collezione di argenteria.",
     "description_en": "Grande vaso decorativo in argento con corpo mosso, bocca a corolla e ricca lavorazione floreale e fogliacea. Punzoni, peso, misure e manifattura da verificare.",
     "description_fr": "Grande vaso decorativo in argento con corpo mosso, bocca a corolla e ricca lavorazione floreale e fogliacea. Punzoni, peso, misure e manifattura da verificare.",
@@ -1855,7 +1859,7 @@
     "category_it": "Argenti",
     "category_en": "Argenti",
     "category_fr": "Argenti",
-    "dimensions": "Da misurare",
+    "dimensions": "L 38 cm con manici × P 24 cm × H 19 cm con coperchio; H 11 cm senza coperchio",
     "description_it": "Elegante e importante legumiera ovale italiana realizzata in argento 800, completa di coperchio e caratterizzata da una raffinata lavorazione di gusto classico.\n\nIl corpo presenta una superficie prevalentemente liscia e lucida, valorizzata da un ricco bordo perimetrale baccellato. Ai lati si sviluppano due manici sagomati con decorazioni vegetali e fogliacee in rilievo.\n\nIl grande coperchio bombato riprende la finitura lucida del corpo ed è impreziosito da una fascia baccellata e da un elaborato pomello terminale a motivo vegetale, finemente lavorato.\n\nSul pezzo sono chiaramente visibili il titolo “800” e il marchio italiano “1541 FI” accompagnato dalla stella, identificativo di un argentiere registrato nella provincia di Firenze.\n\nUn oggetto di argenteria importante, elegante e funzionale, adatto sia all'utilizzo in tavola sia come elemento da collezione.",
     "description_en": "Legumiera ovale con coperchio bombato, pomolo decorativo e manici laterali lavorati. Punzoni, peso e dimensioni da verificare.",
     "description_fr": "Legumiera ovale con coperchio bombato, pomolo decorativo e manici laterali lavorati. Punzoni, peso e dimensioni da verificare.",
@@ -1897,7 +1901,7 @@
     "category_it": "Argenti",
     "category_en": "Argenti",
     "category_fr": "Argenti",
-    "dimensions": "Da misurare",
+    "dimensions": "H 20 × L 12 × P 10 cm",
     "description_it": "Originale scultura decorativa raffigurante un gufo, realizzata in argento 800 e caratterizzata da una particolare costruzione stilizzata delle diverse parti del piumaggio.\n\nIl corpo presenta forme tondeggianti composte da elementi sovrapposti, mentre le ali sono definite da una serie di lunghe piume scanalate che creano un interessante effetto tridimensionale. Il volto, fortemente caratterizzato, è costruito attraverso ampie placche sagomate, grandi occhi circolari, sopracciglia marcate e un elemento centrale che definisce il becco.\n\nParticolarmente curati anche i piccoli artigli e la lavorazione delle piume, che conferiscono alla figura una forte personalità e un gusto decorativo decisamente originale.\n\nSul pezzo sono visibili il titolo “800” e il marchio italiano “1541 FI” con stella, riferibile a un argentiere registrato nella provincia di Firenze.\n\nUn oggetto insolito e molto decorativo, interessante sia come scultura da collezione sia per gli appassionati di argenteria italiana del Novecento.",
     "description_en": "Scultura decorativa raffigurante un gufo con forme stilizzate e dettagli delle piume. Titolo, punzoni, peso e misure da verificare.",
     "description_fr": "Scultura decorativa raffigurante un gufo con forme stilizzate e dettagli delle piume. Titolo, punzoni, peso e misure da verificare.",
@@ -1939,7 +1943,7 @@
     "category_it": "Argenti",
     "category_en": "Argenti",
     "category_fr": "Argenti",
-    "dimensions": "Da misurare",
+    "dimensions": "H 6 × L 11 × P 7 cm circa",
     "description_it": "Raffinata scultura decorativa raffigurante un’ape, realizzata in argento 800 e caratterizzata da una lavorazione particolarmente curata.\n\nIl corpo è costruito attraverso elementi bombati e articolati che riproducono testa, torace e addome dell’insetto, completati da sei zampe sagomate e dettagli del muso. Particolarmente decorative le ali sovrapposte, impreziosite da una fine lavorazione cesellata con motivi floreali e vegetali.\n\nLa superficie lucida dell’argento, insieme alla costruzione tridimensionale e alla ricchezza dei dettagli, conferisce all’oggetto una forte presenza scultorea e un carattere originale.\n\nSul pezzo sono presenti i punzoni “800” e “1541 FI” accompagnato dalla stella, riconducibili alla produzione argentiera italiana.\n\nUn curioso e raffinato oggetto da collezione, adatto anche come elemento decorativo per una scrivania, una libreria o una collezione di argenteria.",
     "description_en": "Scultura decorativa raffigurante un’ape con ali incise e corpo articolato. Titolo, punzoni, peso e misure da verificare.",
     "description_fr": "Scultura decorativa raffigurante un’ape con ali incise e corpo articolato. Titolo, punzoni, peso e misure da verificare.",
@@ -1977,7 +1981,7 @@
     "category_it": "Argenti",
     "category_en": "Argenti",
     "category_fr": "Argenti",
-    "dimensions": "Da misurare",
+    "dimensions": "H 12 × L 15 × P 6 cm circa",
     "description_it": "Elegante scultura decorativa raffigurante un elefante, realizzata in argento 800 e caratterizzata da un interessante contrasto tra le superfici lisce e lucide del corpo e la ricca lavorazione della testa.\n\nLa figura presenta un corpo dalle forme arrotondate sostenuto da quattro robuste zampe cilindriche, lunga coda e caratteristiche zanne ricurve. La testa, le grandi orecchie e la proboscide sono finemente lavorate con motivi ornamentali incisi e cesellati, che conferiscono particolare ricchezza e carattere all'insieme.\n\nLa resa stilizzata del corpo si combina con la minuziosa decorazione della parte anteriore, creando un oggetto di forte presenza decorativa, ispirato alla tradizione dell'argenteria italiana del XX secolo.\n\nPresenti i punzoni “800” e “1541 FI” con stella.\n\nUn raffinato oggetto da collezione, particolarmente adatto a una collezione di argenteria o di soggetti zoomorfi.",
     "description_en": "Scultura decorativa raffigurante un elefante con proboscide, zanne e orecchie lavorate. Titolo, punzoni, peso e misure da verificare.",
     "description_fr": "Scultura decorativa raffigurante un elefante con proboscide, zanne e orecchie lavorate. Titolo, punzoni, peso e misure da verificare.",
@@ -2015,7 +2019,7 @@
     "category_it": "Argenti",
     "category_en": "Argenti",
     "category_fr": "Argenti",
-    "dimensions": "Da misurare",
+    "dimensions": "diametro 30 cm; H 4 cm circa",
     "description_it": "Elegante vassoio rotondo in argento 800, caratterizzato da una ricca lavorazione decorativa eseguita a sbalzo e cesello.\n\nL’ampio piano presenta una fitta decorazione incisa con motivi floreali, fogliati e volute disposti armoniosamente intorno al centro. Il bordo, particolarmente elaborato, è mosso e sagomato secondo il gusto rococò, con successione di volute, elementi vegetali e rilievi ornamentali.\n\nAl centro compare un motivo araldico coronato, che costituisce uno degli elementi più interessanti della composizione. Il vassoio poggia su piccoli piedini decorati, che lo sollevano leggermente dal piano d’appoggio.\n\nSul retro sono presenti i punzoni “800” e “1541 FI” con stella, riferibili alla produzione argentiera italiana.\n\nUn pezzo di notevole effetto decorativo, utilizzabile come vassoio da presentazione oppure esposto come elemento da collezione.",
     "description_en": "Vassoio rotondo con bordo mosso e ricca decorazione a sbalzo e cesello. Punzoni, peso, diametro e manifattura da verificare.",
     "description_fr": "Vassoio rotondo con bordo mosso e ricca decorazione a sbalzo e cesello. Punzoni, peso, diametro e manifattura da verificare.",
@@ -2062,7 +2066,7 @@
     "category_it": "Argenti",
     "category_en": "Argenti",
     "category_fr": "Argenti",
-    "dimensions": "Da misurare",
+    "dimensions": "Salierine: circa L 8 × P 5 × H 4,5 cm",
     "description_it": "Elegante coppia di salierine in argento 925, realizzate in stile neoclassico e accompagnate dai relativi cucchiaini.\n\nI corpi, dalla forma ovale e bombata, sono riccamente decorati a rilievo con motivi a conchiglia, volute e ornati vegetali. Ciascuna salierina poggia su piccoli piedini sagomati, che conferiscono leggerezza ed eleganza alla composizione.\n\nParticolarmente raffinato l’interno dorato, che crea un piacevole contrasto con la superficie esterna in argento. I cucchiaini presentano manici incisi con motivi decorativi coordinati.\n\nSul fondo è visibile il punzone “925” accompagnato dal marchio “BI”.",
     "description_en": "Coppia di salierine decorate, complete di cucchiaini, con interni dorati e piedini mossi. Punzoni, titolo, peso e originalità dei cucchiaini da verificare.",
     "description_fr": "Coppia di salierine decorate, complete di cucchiaini, con interni dorati e piedini mossi. Punzoni, titolo, peso e originalità dei cucchiaini da verificare.",
@@ -2083,10 +2087,6 @@
       {
         "label": "Composizione",
         "value": "2 salierine + 2 cucchiaini"
-      },
-      {
-        "label": "Dimensioni salierine",
-        "value": "circa L 8 × P 5 × H 4,5 cm"
       }
     ],
     "epoch_it": "XX secolo",
@@ -2100,7 +2100,7 @@
     "category_it": "Argenti",
     "category_en": "Argenti",
     "category_fr": "Argenti",
-    "dimensions": "Da misurare",
+    "dimensions": "L 24 × P 13 × H 15,5 cm",
     "description_it": "Elegante teiera italiana in argento 800, caratterizzata da una ricca lavorazione di gusto neoclassico.\n\nIl corpo bombato presenta una marcata lavorazione a costolature verticali, impreziosita nella parte superiore da una fascia finemente cesellata con motivi floreali e vegetali. Il coperchio, anch’esso scanalato, è sormontato da un raffinato pomolo a forma di pigna.\n\nIl lungo beccuccio ricurvo è decorato con motivi fogliacei, mentre il grande manico scuro crea un elegante contrasto con la superficie lucida dell’argento. La teiera poggia su quattro piedini sagomati e decorati.\n\nAll’interno è visibile una tonalità dorata. Sul fondo sono presenti i punzoni “800”, “1541 FI” accompagnato dalla stella e “ITALY”, che ne attestano la manifattura italiana in argento 800.\n\nUn raffinato esempio di argenteria italiana del XX secolo, adatto sia all’uso sia come oggetto decorativo e da collezione.",
     "description_en": "Teiera con corpo costolato, decoro fogliaceo, coperchio con pomolo e manico scuro isolante. Punzoni, titolo, peso e misure da verificare.",
     "description_fr": "Teiera con corpo costolato, decoro fogliaceo, coperchio con pomolo e manico scuro isolante. Punzoni, titolo, peso e misure da verificare.",
@@ -2138,7 +2138,7 @@
     "category_it": "Argenti",
     "category_en": "Argenti",
     "category_fr": "Argenti",
-    "dimensions": "Da misurare",
+    "dimensions": "L 26 × P 14 × H 11 cm",
     "description_it": "Elegante calamaio da scrivania italiano in argento 800, realizzato in stile neoclassico e caratterizzato da una ricca lavorazione decorativa.\n\nLa base rettangolare presenta bordo perlinato, angoli ornati da motivi fogliacei e quattro piedini baccellati. Sulla base sono collocate due vaschette cilindriche in vetro scanalato, inserite entro raffinate montature in argento decorate con festoni e motivi vegetali.\n\nLe due vaschette sono chiuse da coperchi bombati e cesellati, ciascuno sormontato da un elegante pomolo a pigna. La parte centrale presenta gli elementi destinati all'appoggio degli strumenti da scrittura, completando la composizione simmetrica tipica dei servizi da scrittoio di gusto classico.\n\nSul manufatto sono visibili i punzoni “800”, “1541 FI” con stella e “ITALY”, riconducibili a una manifattura italiana in argento 800.\n\nUn raffinato oggetto da scrivania, interessante sia come complemento d'arredo sia per una collezione di argenteria italiana.",
     "description_en": "Calamaio composto da vassoio rettangolare, due vaschette con inserti in vetro e coperchi decorativi, più poggiapenne centrale. Punzoni, titolo, peso, misure e completezza da verificare.",
     "description_fr": "Calamaio composto da vassoio rettangolare, due vaschette con inserti in vetro e coperchi decorativi, più poggiapenne centrale. Punzoni, titolo, peso, misure e completezza da verificare.",
@@ -2217,7 +2217,7 @@
     "description_en": "Expansive pastoral landscape with trees, water, figures and grazing animals, presented in a gilt frame.",
     "description_fr": "Vaste paysage pastoral avec arbres, cours d’eau, personnages et animaux au pâturage, présenté dans un cadre doré.",
     "images": [
-      "assets/images/A049/a049-01.webp"
+      "assets/images/A049/A049-01.webp"
     ],
     "status": "available",
     "specs_it": [
@@ -2259,12 +2259,12 @@
     "category_en": "Decorative Panels",
     "category_fr": "Panneaux décoratifs",
     "title_it": "Coppia di grandi arazzi raffiguranti le Favole di Fedro",
-    "title_en": "Pair of large decorative panels with woodland landscapes",
-    "title_fr": "Paire de grands panneaux décoratifs à paysages boisés",
+    "title_en": "Pair of Large Tapestries Depicting Phaedrus’s Fables",
+    "title_fr": "Paire de grandes tapisseries illustrant les Fables de Phèdre",
     "dimensions": "H 230 × L 100 cm ciascuno",
     "description_it": "Coppia di grandi arazzi verticali raffiguranti episodi tratti dalle Favole di Fedro.\n\nLe composizioni presentano scene narrative ambientate in paesaggi boschivi, con alberi, vegetazione, corsi d’acqua, architetture e figure animali. I due esemplari sono concepiti come pendant e sviluppano soggetti coordinati.\n\nLe notevoli dimensioni conferiscono alla coppia una forte presenza decorativa, adatta a grandi pareti e ambienti di rappresentanza.",
-    "description_en": "Pair of vertical painted panels with woodland landscapes, birds and vegetation, conceived as wall decoration.",
-    "description_fr": "Paire de panneaux verticaux peints de paysages boisés, oiseaux et végétation, conçus comme décor mural.",
+    "description_en": "Pair of large vertical tapestries depicting episodes from Phaedrus’s Fables. The compositions present narrative scenes set in wooded landscapes, with trees, vegetation, streams, architecture and animal figures. The two pieces are conceived as pendants and develop coordinated subjects.\n\nTheir considerable size gives the pair a strong decorative presence, suited to large walls and formal interiors.",
+    "description_fr": "Paire de grandes tapisseries verticales illustrant des épisodes des Fables de Phèdre. Les compositions présentent des scènes narratives situées dans des paysages boisés, avec arbres, végétation, cours d’eau, architectures et figures animales. Les deux pièces sont conçues comme pendants et développent des sujets coordonnés.\n\nLeurs dimensions remarquables confèrent à la paire une forte présence décorative, adaptée aux grands murs et aux intérieurs de prestige.",
     "images": [
       "assets/images/A051/A051-01.webp"
     ],
@@ -2275,12 +2275,12 @@
         "value": "presumibilmente XIX secolo, da verificare"
       },
       {
-        "label": "Soggetto",
-        "value": "paesaggi esotici con vegetazione, architetture e volatile"
+        "label": "Tipologia",
+        "value": "arazzi decorativi"
       },
       {
-        "label": "Stile",
-        "value": "gusto chinoiserie / paesaggistico decorativo"
+        "label": "Soggetto",
+        "value": "episodi tratti dalle Favole di Fedro"
       },
       {
         "label": "Tecnica",
@@ -2288,15 +2288,14 @@
       },
       {
         "label": "Composizione",
-        "value": "2 pannelli pendant"
+        "value": "2 arazzi pendant"
       },
       {
         "label": "Cornice",
         "value": "sottile cornice dorata"
       }
     ],
-    "epoch_it": "presumibilmente XIX secolo, da verificare",
-    "style_it": "gusto chinoiserie / paesaggistico decorativo"
+    "epoch_it": "presumibilmente XIX secolo, da verificare"
   },
   "A052": {
     "category_key": "seating",
@@ -2591,7 +2590,7 @@
     "title_en": "Large hand-knotted Persian rug with floral medallions",
     "title_fr": "Grand tapis persan noué main à médaillons floraux",
     "dimensions": "635 × 390 cm",
-    "description_it": "A158 — Grande tappeto persiano annodato a mano a medaglioni 635 × 390 cm\n\nDESCRIZIONE\n\nImportante tappeto persiano di grandi dimensioni, interamente annodato a mano in lana di qualità e caratterizzato da una buona densità di nodi.\n\nIl vasto campo su fondo blu profondo è riccamente decorato da una fitta trama di motivi floreali e vegetali stilizzati. La composizione è dominata da un grande medaglione centrale nei toni dell’avorio e del bordeaux, circondato da numerosi medaglioni minori disposti armoniosamente all’interno del campo.\n\nParticolarmente elaborata la bordura multipla, scandita da grandi riserve polilobate alternate nei toni del bordeaux, verde salvia e avorio e accompagnate da fasce secondarie con motivi floreali continui.\n\nLa ricca tavolozza comprende blu profondo, bordeaux, rosso, avorio, rosa, verde, azzurro e tonalità ocra. La qualità della lavorazione, la complessità del disegno e le eccezionali dimensioni conferiscono al tappeto una notevole presenza decorativa e scenografica, ideale per grandi saloni e ambienti di rappresentanza.",
+    "description_it": "Importante tappeto persiano di grandi dimensioni, interamente annodato a mano in lana di qualità e caratterizzato da una buona densità di nodi.\n\nIl vasto campo su fondo blu profondo è riccamente decorato da una fitta trama di motivi floreali e vegetali stilizzati. La composizione è dominata da un grande medaglione centrale nei toni dell’avorio e del bordeaux, circondato da numerosi medaglioni minori disposti armoniosamente all’interno del campo.\n\nParticolarmente elaborata la bordura multipla, scandita da grandi riserve polilobate alternate nei toni del bordeaux, verde salvia e avorio e accompagnate da fasce secondarie con motivi floreali continui.\n\nLa ricca tavolozza comprende blu profondo, bordeaux, rosso, avorio, rosa, verde, azzurro e tonalità ocra. La qualità della lavorazione, la complessità del disegno e le eccezionali dimensioni conferiscono al tappeto una notevole presenza decorativa e scenografica, ideale per grandi saloni e ambienti di rappresentanza.",
     "description_en": "Imposing hand-knotted Persian wool rug with a midnight-blue field, polychrome medallions and a richly floral border in ivory, burgundy, sage and pale blue.",
     "description_fr": "Imposant tapis persan en laine noué main, champ bleu nuit, médaillons polychromes et riche bordure florale ivoire, bordeaux, vert sauge et bleu clair. Patine et usures naturelles ; franges usées à restaurer.",
     "images": [
@@ -3111,12 +3110,12 @@
       },
       {
         "label": "Materiali",
-        "value": "legno, vetro, metallo color ottone"
+        "value": "palissandro, ottone e vetro"
       }
     ],
     "epoch_it": "metà XX secolo, circa anni 1950–1960",
     "style_it": "Mid-Century / modernariato",
-    "material_it": "legno, vetro, metallo color ottone"
+    "material_it": "palissandro, ottone e vetro"
   },
   "A071": {
     "category_key": "rugs_textiles",
@@ -3469,14 +3468,35 @@
     "title_it": "Opera grafica firmata Paolo Paradiso",
     "category_it": "Stampe e opere su carta",
     "dimensions": "H 59 × L 43 cm",
-    "description_it": "Opera originale di Paolo Paradiso (Milano, 1957), artista italiano attivo tra Milano e gli Stati Uniti, realizzata personalmente dall’artista per la famiglia.\n\nLa composizione, dal carattere ironico e delicato, raffigura due piccoli personaggi sotto una grande ragnatela a forma di cuore. Il disegno essenziale in bianco e nero è ravvivato dall’accento rosso dell’ombrello, unico elemento cromatico della scena.\n\nL’opera è firmata dall’artista e presentata con ampio passe-partout chiaro e cornice decorativa.\n\nEPOCA\nXX secolo\n\nSTILE\nFigurativo contemporaneo\n\nAUTORE\nPaolo Paradiso (Milano, 1957)\n\nMATERIALE\nTecnica grafica su carta\n\nDIMENSIONI",
+    "description_it": "Opera originale di Paolo Paradiso (Milano, 1957), artista italiano attivo tra Milano e gli Stati Uniti, realizzata personalmente dall’artista per la famiglia.\n\nLa composizione, dal carattere ironico e delicato, raffigura due piccoli personaggi sotto una grande ragnatela a forma di cuore. Il disegno essenziale in bianco e nero è ravvivato dall’accento rosso dell’ombrello, unico elemento cromatico della scena.\n\nL’opera è firmata dall’artista e presentata con ampio passe-partout chiaro e cornice decorativa.",
     "images": [
       "assets/images/A081/A081-01.webp",
       "assets/images/A081/A081-02.webp",
       "assets/images/A081/A081-03.webp"
     ],
     "status": "available",
-    "specs_it": [],
+    "specs_it": [
+      {
+        "label": "Epoca",
+        "value": "XX secolo"
+      },
+      {
+        "label": "Stile",
+        "value": "Figurativo contemporaneo"
+      },
+      {
+        "label": "Autore",
+        "value": "Paolo Paradiso (Milano, 1957)"
+      },
+      {
+        "label": "Materiale",
+        "value": "Tecnica grafica su carta"
+      },
+      {
+        "label": "Provenienza",
+        "value": "Realizzata personalmente dall’artista per la famiglia"
+      }
+    ],
     "description_en": "",
     "description_fr": ""
   },
@@ -5115,7 +5135,7 @@
     "category_key": "furniture",
     "title_it": "Credenza / buffet in radica intarsiata con fianchi curvi",
     "category_it": "Mobili",
-    "dimensions": "Da misurare",
+    "dimensions": "H 97 × L 150 × P 46 cm",
     "description_it": "Elegante credenza a tre ante caratterizzata da una ricca impiallacciatura in radica dalle calde tonalità ambrate, impreziosita da raffinati intarsi geometrici in essenze lignee a contrasto.\n\nIl mobile presenta un fronte architettonico e simmetrico, con grande anta centrale affiancata da due ante laterali poste sui caratteristici fianchi arrotondati. Lesene verticali, cornici modanate e fasce intarsiate scandiscono la superficie, mentre piccoli motivi romboidali decorano i pannelli delle ante.\n\nParticolarmente suggestiva la marezzatura naturale della radica, scelta e disposta in modo da valorizzare il disegno del legno. Il piano superiore segue elegantemente il profilo curvilineo del mobile.\n\nEsemplare di notevole presenza decorativa, adatto sia ad ambienti classici sia come pezzo d’accento in interni contemporanei.",
     "images": [
       "assets/images/A121/A121-01.webp",
@@ -5310,7 +5330,7 @@
     "category_en": "Sculptures",
     "category_fr": "Sculptures",
     "dimensions": "H 32 × L 17 × P 26 cm",
-    "description_it": "Gruppo scultoreo in bronzo patinato attribuito a Paolo Troubetzkoy (Intra, 1866 – Pallanza, 1938), raffigurante un giovane viandante o contadino accompagnato da un asinello.\n\nLa figura maschile è rappresentata scalza, con pantaloni corti, fazzoletto annodato al collo e ampio cappello. La posa, con il capo inclinato e appoggiato alla mano, conferisce alla composizione un carattere spontaneo e narrativo. Accanto al giovane, l'asinello è modellato con particolare attenzione alla fisionomia e ai dettagli dei finimenti.\n\nIl gruppo poggia su una base naturalistica irregolare, lavorata a imitazione del terreno. La modellazione vivace delle superfici, l'interesse per la figura colta in un atteggiamento quotidiano e la presenza dell'animale sono coerenti con soggetti ricorrenti nella produzione di Troubetzkoy, che dedicò numerose opere anche al rapporto tra figure umane e animali. È documentata, ad esempio, la presenza di un suo Ragazzo e cane alla Mostra Nazionale di Belle Arti di Milano del 1906. (https://dizionariodartesartori.it/artisti/troubetzkoy-paolo)\n\nCaratteristiche",
+    "description_it": "Gruppo scultoreo in bronzo patinato attribuito a Paolo Troubetzkoy (Intra, 1866 – Pallanza, 1938), raffigurante un giovane viandante o contadino accompagnato da un asinello.\n\nLa figura maschile è rappresentata scalza, con pantaloni corti, fazzoletto annodato al collo e ampio cappello. La posa, con il capo inclinato e appoggiato alla mano, conferisce alla composizione un carattere spontaneo e narrativo. Accanto al giovane, l'asinello è modellato con particolare attenzione alla fisionomia e ai dettagli dei finimenti.\n\nIl gruppo poggia su una base naturalistica irregolare, lavorata a imitazione del terreno. La modellazione vivace delle superfici, l'interesse per la figura colta in un atteggiamento quotidiano e la presenza dell'animale sono coerenti con soggetti ricorrenti nella produzione di Troubetzkoy, che dedicò numerose opere anche al rapporto tra figure umane e animali. È documentata, ad esempio, la presenza di un suo Ragazzo e cane alla Mostra Nazionale di Belle Arti di Milano del 1906. (https://dizionariodartesartori.it/artisti/troubetzkoy-paolo)",
     "images": [
       "assets/images/A127/A127-01.webp",
       "assets/images/A127/A127-02.webp",
@@ -5339,10 +5359,6 @@
       {
         "label": "Epoca",
         "value": "prima metà XX secolo"
-      },
-      {
-        "label": "Dimensioni",
-        "value": "H 32 × L 17 × P 26 cm"
       }
     ],
     "material_it": "bronzo patinato",
@@ -5404,7 +5420,7 @@
     "category_en": "Seating and salons",
     "category_fr": "Sièges et salons",
     "dimensions": "H 74 × L 113 × P 50 cm",
-    "description_it": "Elegante divanetto a due posti in stile Luigi XV, caratterizzato da una struttura in legno sagomato e intagliato, con linea avvolgente dello schienale e dei fianchi, grembiale mosso e gambe arcuate di gusto rocaille.\n\nLa seduta e lo schienale sono rivestiti in tessuto nei toni naturali del beige, impreziosito da importanti ricami floreali policromi raffiguranti composizioni di rose e altri fiori nei toni del rosa, avorio, verde e lilla. Il ricamo è stato realizzato dal noto atelier Cannetta di Milano, elemento particolarmente interessante per la qualità decorativa e la provenienza milanese della lavorazione tessile.\n\nIl rivestimento è rifinito lungo il profilo della struttura con una fila continua di borchie decorative. La struttura lignea presenta intagli floreali e motivi a volute, particolarmente evidenti sul grembiale anteriore e in corrispondenza delle gambe.\n\nL'insieme conserva un aspetto elegante e decorativo, con normale patina e segni del tempo sulla struttura lignea e sul rivestimento, coerenti con l'età e l'uso. I ricami costituiscono l'elemento distintivo del pezzo e sono particolarmente adatti a valorizzare il divanetto in un ambiente classico o in contrasto con un arredamento contemporaneo.\n\nCaratteristiche",
+    "description_it": "Elegante divanetto a due posti in stile Luigi XV, caratterizzato da una struttura in legno sagomato e intagliato, con linea avvolgente dello schienale e dei fianchi, grembiale mosso e gambe arcuate di gusto rocaille.\n\nLa seduta e lo schienale sono rivestiti in tessuto nei toni naturali del beige, impreziosito da importanti ricami floreali policromi raffiguranti composizioni di rose e altri fiori nei toni del rosa, avorio, verde e lilla. Il ricamo è stato realizzato dal noto atelier Cannetta di Milano, elemento particolarmente interessante per la qualità decorativa e la provenienza milanese della lavorazione tessile.\n\nIl rivestimento è rifinito lungo il profilo della struttura con una fila continua di borchie decorative. La struttura lignea presenta intagli floreali e motivi a volute, particolarmente evidenti sul grembiale anteriore e in corrispondenza delle gambe.\n\nL'insieme conserva un aspetto elegante e decorativo, con normale patina e segni del tempo sulla struttura lignea e sul rivestimento, coerenti con l'età e l'uso. I ricami costituiscono l'elemento distintivo del pezzo e sono particolarmente adatti a valorizzare il divanetto in un ambiente classico o in contrasto con un arredamento contemporaneo.",
     "images": [
       "assets/images/A129/A129-01.webp",
       "assets/images/A129/A129-02.webp"
@@ -5430,10 +5446,6 @@
       {
         "label": "Decorazione",
         "value": "composizioni floreali con rose e fiori"
-      },
-      {
-        "label": "Dimensioni",
-        "value": "H 74 × L 113 × P 50 cm"
       }
     ],
     "epoch_it": "Luigi XV / Rocaille",
@@ -5444,15 +5456,15 @@
   "A130": {
     "category_key": "sculptures",
     "title_it": "Giuseppe Renda – Giovane figura maschile con copricapo",
-    "title_en": "Bronze Figure of a Young Man with Flower, Signed F. Renda",
-    "title_fr": "Sculpture en bronze, jeune homme à la fleur, signée F. Renda",
+    "title_en": "Bronze Figure of a Young Man with Flower, Signed G. Renda",
+    "title_fr": "Sculpture en bronze, jeune homme à la fleur, signée G. Renda",
     "category_it": "Sculture",
     "category_en": "Sculptures",
     "category_fr": "Sculptures",
     "dimensions": "H 39 × L 15 × P 7 cm",
     "description_it": "Scultura in bronzo patinato di Giuseppe Renda (1859–1939), raffigurante una giovane figura maschile stante, colta in posa dinamica con un braccio sollevato e l'altro appoggiato al fianco. Il personaggio indossa un ampio copricapo modellato con forte resa plastica e un essenziale drappeggio ai fianchi.\n\nLa figura presenta superfici levigate nel corpo, contrapposte alla modellazione più materica del copricapo e della base irregolare. Firma “G. RENDA” impressa sulla base + iscrizione relativa ai diritti d'autore.",
-    "description_en": "Patinated bronze figure of a standing young man raising a flower in one hand. The elongated, animated figure rests on a rectangular naturalistic base bearing the signature “F. Renda” and a “Scultura d’autore” foundry mark.",
-    "description_fr": "Figure en bronze patiné représentant un jeune homme debout levant une fleur. La silhouette élancée repose sur une base naturaliste rectangulaire portant la signature « F. Renda » et la marque « Scultura d’autore ».",
+    "description_en": "Patinated bronze figure by Giuseppe Renda (1859–1939) of a standing young man raising a flower in one hand. The elongated, animated figure rests on a rectangular naturalistic base bearing the signature “G. Renda” and a “Scultura d’autore” foundry mark.",
+    "description_fr": "Figure en bronze patiné de Giuseppe Renda (1859–1939) représentant un jeune homme debout levant une fleur. La silhouette élancée repose sur une base naturaliste rectangulaire portant la signature « G. Renda » et la marque « Scultura d’autore ».",
     "images": [
       "assets/images/A130/A130-01.webp",
       "assets/images/A130/A130-02.webp",
@@ -5472,7 +5484,7 @@
     "specs_it": [
       {
         "label": "Autore",
-        "value": "F. Renda"
+        "value": "Giuseppe Renda (1859–1939)"
       },
       {
         "label": "Epoca",
@@ -5485,10 +5497,6 @@
       {
         "label": "Soggetto",
         "value": "giovane con fiore"
-      },
-      {
-        "label": "Dimensioni",
-        "value": "H 39 × L 15 × P 7 cm"
       }
     ]
   },
