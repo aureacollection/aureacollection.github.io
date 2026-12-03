@@ -214,6 +214,7 @@ button.cta {
   outline: 2px solid rgba(168, 119, 50, .25);
   border-color: #a87732;
 }
+#inquiryForm label[hidden] { display: none; }
 .form-submit { justify-self: start; margin-top: .4rem; }
 .form-note { margin: 0; color: #7a7167; font-size: .83rem; }
 .honeypot {
