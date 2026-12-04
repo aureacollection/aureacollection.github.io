@@ -835,69 +835,6 @@
     "style_it": "gusto Luigi Filippo / revival ottocentesco",
     "material_it": "legno intagliato, imbottitura e tessuto"
   },
-  "A017": {
-    "category_key": "furniture",
-    "title_it": "Grande console rustica italiana in legno massello",
-    "title_en": "Large Italian Rustic Solid-Wood Console",
-    "title_fr": "Grande console rustique italienne en bois massif",
-    "category_it": "Mobili",
-    "category_en": "Consoles",
-    "category_fr": "Consoles",
-    "dimensions": "Da misurare",
-    "description_it": "Particolare console in legno caratterizzata da una struttura solida e lineare e da un ampio pannello posteriore lavorato a intreccio, in paglia di Vienna.\n\nIl mobile presenta un piano rettangolare spesso e leggermente aggettante, delimitato da una semplice cornice modanata. La struttura è sostenuta da robusti montanti squadrati, collegati lateralmente da traverse orizzontali.\n\nL'elemento più caratteristico è il grande pannello centrale a trama fitta e regolare, che crea un piacevole contrasto materico con la struttura lignea.\n\nLa superficie del legno conserva una marcata patina, con variazioni cromatiche, usure, graffi e irregolarità che ne sottolineano il carattere vissuto e l'aspetto autenticamente rustico.\n\nUn mobile versatile e decorativo, utilizzabile come console, elemento da ingresso o complemento d'arredo in ambienti rustici, country o eclettici.",
-    "description_en": "Large Italian solid-wood console with architectural proportions, a thick top, robust rectangular legs and a pronounced aged patina.",
-    "description_fr": "Grande console italienne en bois massif, aux proportions architecturales, avec plateau épais, pieds robustes et patine ancienne marquée.",
-    "images": [
-      "assets/images/A017/A017-01.webp",
-      "assets/images/A017/A017-02.webp"
-    ],
-    "status": "available",
-    "detail_sections_it": [
-      {
-        "title": "Perché questo pezzo è speciale",
-        "paragraphs": [
-          "La semplicità della costruzione mette in primo piano la materia e i segni del tempo. È un mobile autentico e versatile, utilizzabile come console, banco espositivo o tavolo da parete."
-        ]
-      }
-    ],
-    "detail_sections_en": [
-      {
-        "title": "Why this piece is special",
-        "paragraphs": [
-          "Its restrained construction highlights the material and natural signs of age. It is an authentic and versatile piece for use as a console, display counter or wall table."
-        ]
-      }
-    ],
-    "detail_sections_fr": [
-      {
-        "title": "Pourquoi cette pièce est spéciale",
-        "paragraphs": [
-          "La sobriété de la construction met en valeur la matière et les traces du temps. Une pièce authentique et polyvalente."
-        ]
-      }
-    ],
-    "specs_it": [
-      {
-        "label": "Epoca",
-        "value": "XIX – inizi XX secolo"
-      },
-      {
-        "label": "Tipologia",
-        "value": "console"
-      },
-      {
-        "label": "Materiale",
-        "value": "legno e pannello intrecciato, presumibilmente paglia di Vienna"
-      },
-      {
-        "label": "Stile",
-        "value": "rustico / tradizionale"
-      }
-    ],
-    "epoch_it": "XIX – inizi XX secolo",
-    "style_it": "rustico / tradizionale",
-    "material_it": "legno e pannello intrecciato, presumibilmente paglia di Vienna"
-  },
   "A018": {
     "category_key": "furniture",
     "title_it": "Scrivania italiana in noce con piano in pelle e due cassetti",
