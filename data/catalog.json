@@ -166,9 +166,9 @@
     "category_en": "Furniture",
     "category_fr": "Mobilier",
     "dimensions": "H 44 × L 120 × P 55 cm",
-    "description_it": "Elegante tavolino da salotto con piano in alabastro naturale lucidato e struttura in bronzo massiccio finemente lavorato, realizzato in stile Luigi XV.\n\nIl piano in alabastro presenta splendide venature naturali nei toni del verde, miele e rosato, caratteristiche tipiche di questa pietra decorativa e che rendono ogni pezzo unico. La base è riccamente decorata con motivi rocaille e gambe cabriole, tipiche dello stile francese Luigi XV.\n\nStruttura molto solida e pesante, tavolino elegante e scenografico, ideale per salotti classici o ambienti di rappresentanza.",
-    "description_en": "Louis XV style table with a natural alabaster top and a richly worked bronze frame.",
-    "description_fr": "Table de style Louis XV avec plateau en albâtre naturel et structure en bronze richement ouvragée.",
+    "description_it": "Elegante tavolino da salotto con piano in onice naturale lucidato e struttura in bronzo massiccio finemente lavorato, realizzato in stile Luigi XV.\n\nIl piano in onice presenta splendide venature naturali nei toni del verde, miele e rosato, caratteristiche tipiche di questa pietra decorativa e che rendono ogni pezzo unico. La base è riccamente decorata con motivi rocaille e gambe cabriole, tipiche dello stile francese Luigi XV.\n\nStruttura molto solida e pesante, tavolino elegante e scenografico, ideale per salotti classici o ambienti di rappresentanza.",
+    "description_en": "Louis XV style table with a natural onyx top and a richly worked bronze frame.",
+    "description_fr": "Table de style Louis XV avec plateau en onyx naturel et structure en bronze richement ouvragée.",
     "images": [
       "assets/images/A005/A005-01.webp",
       "assets/images/A005/A005-02.webp",
@@ -182,7 +182,7 @@
     "status": "available",
     "epoch_it": "XX secolo",
     "style_it": "Luigi XV",
-    "material_it": "Alabastro naturale lucidato e bronzo massiccio finemente lavorato",
+    "material_it": "Onice naturale lucidato e bronzo massiccio finemente lavorato",
     "specs_it": [
       {
         "label": "Epoca",
@@ -194,15 +194,15 @@
       },
       {
         "label": "Materiale",
-        "value": "Alabastro naturale lucidato e bronzo massiccio finemente lavorato"
+        "value": "Onice naturale lucidato e bronzo massiccio finemente lavorato"
       }
     ],
     "epoch_en": "20th century",
     "epoch_fr": "XXe siècle",
     "style_en": "Louis XV",
     "style_fr": "Louis XV",
-    "material_en": "Polished natural alabaster and finely worked solid bronze",
-    "material_fr": "Albâtre naturel poli et bronze massif finement ouvragé"
+    "material_en": "Polished natural onyx and finely worked solid bronze",
+    "material_fr": "Onyx naturel poli et bronze massif finement ouvragé"
   },
   "A006": {
     "category_key": "clocks",
@@ -2484,8 +2484,8 @@
     "category_en": "Furniture",
     "category_fr": "Mobilier",
     "title_it": "Scrittorio detto “Mazzarino”, rocchetto - Lombardia, inizi XVIII secolo",
-    "title_en": "Mazarine Desk with Bobbin Turning (“rocchetto”), Lombardy, Early 18th Century",
-    "title_fr": "Bureau dit Mazarine à tournage en bobine (« rocchetto »), Lombardie, début du XVIIIe siècle",
+    "title_en": "Mazarine Desk (“rocchetto”), Lombardy, Early 18th Century",
+    "title_fr": "Bureau dit Mazarine (« rocchetto »), Lombardie, début du XVIIIe siècle",
     "dimensions": "",
     "description_it": "Importante scrittorio lombardo detto “Mazzarino”, risalente agli inizi del XVIII secolo, caratterizzato da una struttura architettonica articolata e da una ricca decorazione in radica e legni impiallacciati, elegantemente contrastati da elementi ebanizzati.\n\nIl fronte è organizzato attorno al vano centrale, affiancato da due corpi laterali con serie di cassetti a profilo mosso. La parte superiore è completata da un'alzata composta da numerosi piccoli cassetti, anch'essi impreziositi dalla ricca marezzatura della radica.\n\nLa struttura è scandita da montanti e gambe tornite ebanizzate, raccordate inferiormente da traverse sagomate. Le numerose bocchette decorative in metallo dorato arricchiscono ulteriormente il fronte e sottolineano il carattere prestigioso del mobile.\n\nDi particolare interesse la qualità dell'impiallacciatura, con venature della radica accuratamente selezionate e disposte secondo effetti simmetrici e decorativi. La lavorazione dei fianchi e l'articolazione della struttura conferiscono allo scrittorio una forte presenza scultorea e testimoniano l'alto livello dell'ebanisteria lombarda dell'epoca.",
     "description_en": "Important Lombard Mazarine desk with richly figured veneer and numerous drawers arranged in the side sections and raised superstructure.",
@@ -5952,7 +5952,7 @@
   },
   "A127": {
     "category_key": "sculptures",
-    "title_it": "Paolo Troubetzkoy (1866–1938) - Giovane con asinello, scultura in bronzo",
+    "title_it": "Attribuito a Paolo Troubetzkoy (1866–1938) - Giovane con asinello, scultura in bronzo",
     "category_it": "Sculture",
     "category_en": "Sculptures",
     "category_fr": "Sculptures",
@@ -5972,7 +5972,7 @@
     "status": "available",
     "specs_it": [
       {
-        "label": "Autore",
+        "label": "Attribuzione",
         "value": "Paolo Troubetzkoy (1866–1938)"
       },
       {
@@ -6101,15 +6101,15 @@
   "A130": {
     "category_key": "sculptures",
     "title_it": "Giuseppe Renda – Giovane figura maschile con copricapo",
-    "title_en": "Bronze Figure of a Young Man with Flower, Signed G. Renda",
-    "title_fr": "Sculpture en bronze, jeune homme à la fleur, signée G. Renda",
+    "title_en": "Bronze Figure of a Young Man with Headdress, Signed G. Renda",
+    "title_fr": "Sculpture en bronze, jeune homme à la coiffe, signée G. Renda",
     "category_it": "Sculture",
     "category_en": "Sculptures",
     "category_fr": "Sculptures",
     "dimensions": "H 39 × L 15 × P 7 cm",
     "description_it": "Scultura in bronzo patinato di Giuseppe Renda (1859–1939), raffigurante una giovane figura maschile stante, colta in posa dinamica con un braccio sollevato e l'altro appoggiato al fianco. Il personaggio indossa un ampio copricapo modellato con forte resa plastica e un essenziale drappeggio ai fianchi.\n\nLa figura presenta superfici levigate nel corpo, contrapposte alla modellazione più materica del copricapo e della base irregolare. Firma “G. RENDA” impressa sulla base + iscrizione relativa ai diritti d'autore.",
-    "description_en": "Patinated bronze figure by Giuseppe Renda (1859–1939) of a standing young man raising a flower in one hand. The elongated, animated figure rests on a rectangular naturalistic base bearing the signature “G. Renda” and a “Scultura d’autore” foundry mark.",
-    "description_fr": "Figure en bronze patiné de Giuseppe Renda (1859–1939) représentant un jeune homme debout levant une fleur. La silhouette élancée repose sur une base naturaliste rectangulaire portant la signature « G. Renda » et la marque « Scultura d’autore ».",
+    "description_en": "Patinated bronze figure by Giuseppe Renda (1859–1939) of a standing young man in a dynamic pose, one arm raised and the other resting on his hip, wearing a broad headdress. The elongated, animated figure rests on a rectangular naturalistic base bearing the signature “G. Renda” and a “Scultura d’autore” foundry mark.",
+    "description_fr": "Figure en bronze patiné de Giuseppe Renda (1859–1939) représentant un jeune homme debout en pose dynamique, un bras levé et l’autre appuyé sur la hanche, coiffé d’une large coiffe. La silhouette élancée repose sur une base naturaliste rectangulaire portant la signature « G. Renda » et la marque « Scultura d’autore ».",
     "images": [
       "assets/images/A130/A130-01.webp",
       "assets/images/A130/A130-02.webp",
