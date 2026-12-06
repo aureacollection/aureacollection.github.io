@@ -82,7 +82,7 @@
     "category_en": "Mirrors",
     "category_fr": "Miroirs",
     "dimensions": "H 115 × L 90 cm",
-    "description_it": "Elegante specchiera in stile Luigi XV, caratterizzata da una ricca cornice in legno intagliato e dorato a foglia oro. La cornice presenta una raffinata decorazione a rilievo con motivi vegetali e ornamentali che percorrono l’intero perimetro.\n\nParticolarmente elaborata la cimasa superiore, finemente scolpita con ampie volute contrapposte e motivi fogliacei, organizzati simmetricamente attorno a un elemento centrale sagomato. L’andamento mosso e sinuoso della parte superiore conferisce alla specchiera la leggerezza e l’eleganza tipiche del gusto Luigi XV.\n\nLe proporzioni verticali e l’importante apparato decorativo ne fanno un elemento di forte presenza, adatto a ingressi, salotti, camere o ambienti di rappresentanza, sia in contesti classici sia come elemento antico di contrasto in interni contemporanei.\n\nEPOCA\nSeconda metà XVIII secolo\n\nSTILE\nLuigi XV\n\nMATERIALE\nLegno intagliato e dorato a foglia oro, specchio antico originale\n\nDIMENSIONI",
+    "description_it": "Elegante specchiera in stile Luigi XV, caratterizzata da una ricca cornice in legno intagliato e dorato a foglia oro. La cornice presenta una raffinata decorazione a rilievo con motivi vegetali e ornamentali che percorrono l’intero perimetro.\n\nParticolarmente elaborata la cimasa superiore, finemente scolpita con ampie volute contrapposte e motivi fogliacei, organizzati simmetricamente attorno a un elemento centrale sagomato. L’andamento mosso e sinuoso della parte superiore conferisce alla specchiera la leggerezza e l’eleganza tipiche del gusto Luigi XV.\n\nLe proporzioni verticali e l’importante apparato decorativo ne fanno un elemento di forte presenza, adatto a ingressi, salotti, camere o ambienti di rappresentanza, sia in contesti classici sia come elemento antico di contrasto in interni contemporanei.",
     "description_en": "An elegant Louis XV style mirror with a rich carved frame gilded with gold leaf. The frame is finely decorated in relief with foliate and ornamental motifs running around its entire perimeter.\n\nThe crest is particularly elaborate, finely carved with broad opposing scrolls and leaf motifs arranged symmetrically around a shaped central element. The lively, curving line of the upper section gives the mirror the lightness and elegance typical of Louis XV taste.\n\nIts upright proportions and substantial ornament make it a piece of strong presence, suited to entrance halls, drawing rooms, bedrooms or reception rooms, in classic settings or as an antique accent in contemporary interiors.",
     "description_fr": "Élégant miroir de style Louis XV, au riche cadre en bois sculpté et doré à la feuille d’or. Le cadre est orné d’un raffiné décor en relief de motifs végétaux et ornementaux qui en parcourt tout le pourtour.\n\nLe fronton est particulièrement travaillé, finement sculpté de larges volutes affrontées et de motifs feuillagés disposés symétriquement autour d’un élément central chantourné. Le mouvement souple de la partie supérieure confère au miroir la légèreté et l’élégance propres au goût Louis XV.\n\nSes proportions verticales et son important décor en font une pièce d’une forte présence, adaptée à une entrée, un salon, une chambre ou une pièce de réception, dans un cadre classique comme en contrepoint ancien dans un intérieur contemporain.",
     "images": [
@@ -94,8 +94,50 @@
       "assets/images/A002/A002-06.webp"
     ],
     "status": "available",
-    "specs_it": [],
-    "dimensions_en": "H 115 × W 90 cm"
+    "specs_it": [
+      {
+        "label": "Epoca",
+        "value": "Seconda metà XVIII secolo"
+      },
+      {
+        "label": "Stile",
+        "value": "Luigi XV"
+      },
+      {
+        "label": "Materiale",
+        "value": "Legno intagliato e dorato a foglia oro, specchio antico originale"
+      }
+    ],
+    "dimensions_en": "H 115 × W 90 cm",
+    "specs_en": [
+      {
+        "label": "Period",
+        "value": "Second half of the 18th century"
+      },
+      {
+        "label": "Style",
+        "value": "Louis XV"
+      },
+      {
+        "label": "Material",
+        "value": "Carved wood gilded with gold leaf, original antique mirror"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Époque",
+        "value": "Seconde moitié du XVIIIe siècle"
+      },
+      {
+        "label": "Style",
+        "value": "Louis XV"
+      },
+      {
+        "label": "Matériau",
+        "value": "Bois sculpté et doré à la feuille d’or, miroir ancien d’origine"
+      }
+    ],
+    "dimensions_fr": "H 115 × L 90 cm"
   },
   "A003": {
     "category_key": "seating",
@@ -498,7 +540,7 @@
     "specs_it": [
       {
         "label": "Epoca",
-        "value": "XIX–XX secolo, da verificare"
+        "value": "probabilmente XIX–XX secolo"
       },
       {
         "label": "Stile",
@@ -513,7 +555,7 @@
         "value": "legno, tessuto, imbottitura e passamaneria"
       }
     ],
-    "epoch_it": "XIX–XX secolo, da verificare",
+    "epoch_it": "probabilmente XIX–XX secolo",
     "style_it": "Luigi XVI",
     "material_it": "legno, tessuto, imbottitura e passamaneria",
     "epoch_en": "Probably 19th–20th century",
@@ -588,10 +630,6 @@
     ],
     "status": "available",
     "specs_it": [
-      {
-        "label": "Epoca",
-        "value": "da verificare"
-      },
       {
         "label": "Stile",
         "value": "gusto rocaille / Luigi XV"
@@ -2077,7 +2115,7 @@
     "category_en": "Ceramics and porcelain",
     "category_fr": "Céramiques et porcelaines",
     "dimensions": "H 66 × L max 25 cm; circonferenza max circa 78 cm ciascuno",
-    "description_it": "Importante coppia di grandi vasi ornamentali in porcellana policroma, caratterizzati da corpo slanciato a balaustro e ampio collo svasato con bordo ondulato.\n\nLa decorazione, particolarmente ricca, si sviluppa sull’intera superficie alternando grandi riserve figurate con personaggi in abiti tradizionali, scene di paesaggio e architetture, a composizioni floreali nei toni del rosso, blu, verde, rosa e arancio. Dettagli dorati sottolineano alcuni elementi ornamentali e il profilo del bordo superiore.\n\nSul fondo sono presenti caratteri dipinti in rosso, documentati fotograficamente. Sulla base delle sole fotografie non è prudente attribuire con certezza manifattura ed epoca attraverso il marchio; consiglierei quindi di mantenerlo documentato senza tradurlo o attribuirlo finché non viene verificato.\n\nLa coppia presenta un notevole impatto decorativo grazie alle dimensioni, alla forma slanciata e alla vivacità della decorazione policroma.",
+    "description_it": "Importante coppia di grandi vasi ornamentali in porcellana policroma, caratterizzati da corpo slanciato a balaustro e ampio collo svasato con bordo ondulato.\n\nLa decorazione, particolarmente ricca, si sviluppa sull’intera superficie alternando grandi riserve figurate con personaggi in abiti tradizionali, scene di paesaggio e architetture, a composizioni floreali nei toni del rosso, blu, verde, rosa e arancio. Dettagli dorati sottolineano alcuni elementi ornamentali e il profilo del bordo superiore.\n\nSul fondo sono presenti caratteri dipinti in rosso, documentati fotograficamente. Sulla base delle sole fotografie, manifattura ed epoca non sono attribuite attraverso il marchio, che è qui documentato senza traduzione né attribuzione.\n\nLa coppia presenta un notevole impatto decorativo grazie alle dimensioni, alla forma slanciata e alla vivacità della decorazione policroma.",
     "description_en": "An important pair of large ornamental vases in polychrome porcelain, with slender baluster bodies and broad flared necks with wavy rims.\n\nThe particularly rich decoration covers the entire surface, alternating large figurative reserves with figures in traditional dress, landscape scenes and architecture with floral compositions in shades of red, blue, green, pink and orange. Gilt details highlight some ornamental elements and the profile of the upper rim.\n\nCharacters painted in red on the base are documented in the photographs. On the basis of photographs alone, the manufactory and date are not attributed from the mark, which is recorded here without translation or attribution.\n\nThe pair has considerable decorative impact thanks to its size, slender form and the vivacity of its polychrome decoration.",
     "description_fr": "Importante paire de grands vases ornementaux en porcelaine polychrome, au corps élancé de forme balustre et au large col évasé à bord ondulé.\n\nLe décor, particulièrement riche, couvre toute la surface, alternant de grandes réserves animées de personnages en costume traditionnel, de scènes de paysage et d’architectures, avec des compositions florales aux tons de rouge, de bleu, de vert, de rose et d’orange. Des détails dorés soulignent certains éléments ornementaux et le profil du bord supérieur.\n\nDes caractères peints en rouge sous la base sont documentés en photographie. Sur la seule base des photographies, la manufacture et la datation ne sont pas attribuées à partir de la marque, qui est ici consignée sans traduction ni attribution.\n\nLa paire offre un remarquable impact décoratif grâce à ses dimensions, à sa forme élancée et à la vivacité de son décor polychrome.",
     "images": [
@@ -2181,7 +2219,7 @@
   },
   "A024": {
     "category_key": "ceramics",
-    "title_it": "Coppia di grande vasi giapponesi dell’Ottocento con samurai",
+    "title_it": "Coppia di grandi vasi giapponesi dell’Ottocento con samurai",
     "title_en": "Pair of Large Nineteenth-Century Japanese Vases with Samurai",
     "title_fr": "Paire de grands vases japonais du XIXe siècle à décor de samouraïs",
     "category_it": "Ceramiche e porcellane",
@@ -2690,7 +2728,7 @@
     "specs_it": [
       {
         "label": "Epoca",
-        "value": "XX secolo, da verificare"
+        "value": "probabilmente XX secolo"
       },
       {
         "label": "Tecnica",
@@ -2709,7 +2747,7 @@
         "value": "legno decorato con finitura dorata e brunita"
       }
     ],
-    "epoch_it": "XX secolo, da verificare",
+    "epoch_it": "probabilmente XX secolo",
     "epoch_en": "Probably 20th century",
     "epoch_fr": "Probablement XXe siècle",
     "dimensions_en": "H 82 × W 51 cm",
@@ -2767,7 +2805,7 @@
     "category_en": "Silver",
     "category_fr": "Argenterie",
     "dimensions": "",
-    "description_it": "Elegante servizio italiano da tè e caffè in argento 800, composto da cinque elementi coordinati caratterizzati da forme classiche, superfici lucide e proporzioni armoniose.\n\nIl servizio comprende una caffettiera alta, una teiera, una lattiera e due contenitori con coperchio, tutti realizzati secondo un disegno unitario. Le caffettiere presentano corpi bombati, piedi circolari modanati, becchi elegantemente ricurvi e coperchi sormontati da piccoli pomoli ornamentali.\n\nI manici scuri, realizzati in materiale isolante da verificare, creano un raffinato contrasto con la brillantezza dell'argento e permettono la presa degli elementi destinati alle bevande calde.\n\nI contenitori con coperchio sono impreziositi da piccoli manici laterali lavorati e riprendono le forme arrotondate e le modanature dell'intero servizio.\n\nSono visibili il punzone “800”, indicativo del titolo dell'argento, e ulteriori marchi numerici e di fabbricazione da identificare con precisione.\n\nIl servizio si distingue per l'eleganza delle proporzioni e per l'ottimo effetto decorativo delle superfici in argento lucidato.",
+    "description_it": "Elegante servizio italiano da tè e caffè in argento 800, composto da cinque elementi coordinati caratterizzati da forme classiche, superfici lucide e proporzioni armoniose.\n\nIl servizio comprende una caffettiera alta, una teiera, una lattiera e due contenitori con coperchio, tutti realizzati secondo un disegno unitario. Le caffettiere presentano corpi bombati, piedi circolari modanati, becchi elegantemente ricurvi e coperchi sormontati da piccoli pomoli ornamentali.\n\nI manici scuri, realizzati in materiale isolante, creano un raffinato contrasto con la brillantezza dell'argento e permettono la presa degli elementi destinati alle bevande calde.\n\nI contenitori con coperchio sono impreziositi da piccoli manici laterali lavorati e riprendono le forme arrotondate e le modanature dell'intero servizio.\n\nSono visibili il punzone “800”, indicativo del titolo dell'argento, e ulteriori marchi numerici e di fabbricazione.\n\nIl servizio si distingue per l'eleganza delle proporzioni e per l'ottimo effetto decorativo delle superfici in argento lucidato.",
     "description_en": "An elegant Italian tea and coffee service in 800 silver, comprising five matching pieces with classic forms, polished surfaces and harmonious proportions.\n\nThe service includes a tall coffee pot, a teapot, a milk jug and two covered containers, all made to a unified design. The pots have rounded bodies, moulded circular feet, elegantly curved spouts and lids topped by small ornamental finials.\n\nThe dark handles, in an insulating material, create a refined contrast with the brilliance of the silver and allow the pieces intended for hot drinks to be held.\n\nThe covered containers are enriched with small worked side handles and repeat the rounded forms and mouldings of the whole service.\n\nThe “800” mark, indicating the silver standard, is visible, together with further numerical and maker’s marks.\n\nThe service stands out for the elegance of its proportions and the fine decorative effect of its polished silver surfaces.",
     "description_fr": "Élégant service à thé et à café italien en argent 800, composé de cinq pièces assorties aux formes classiques, aux surfaces brillantes et aux proportions harmonieuses.\n\nLe service comprend une haute cafetière, une théière, un pot à lait et deux récipients couverts, tous réalisés selon un dessin unitaire. Les verseuses présentent des corps renflés, des pieds circulaires moulurés, des becs élégamment incurvés et des couvercles surmontés de petites prises ornementales.\n\nLes anses sombres, en matériau isolant, créent un raffiné contraste avec l’éclat de l’argent et permettent de saisir les pièces destinées aux boissons chaudes.\n\nLes récipients couverts sont agrémentés de petites anses latérales travaillées et reprennent les formes arrondies et les moulures de l’ensemble du service.\n\nLe poinçon « 800 », indiquant le titre de l’argent, est visible, ainsi que d’autres marques numériques et de fabricant.\n\nLe service se distingue par l’élégance de ses proportions et par le bel effet décoratif de ses surfaces en argent poli.",
     "images": [
@@ -2782,7 +2820,7 @@
       },
       {
         "label": "Materiale",
-        "value": "argento 800; manici in materiale scuro da verificare"
+        "value": "argento 800; manici in materiale scuro"
       },
       {
         "label": "Epoca",
@@ -2790,7 +2828,7 @@
       },
       {
         "label": "Provenienza",
-        "value": "Italia, da confermare attraverso i punzoni"
+        "value": "probabilmente Italia"
       },
       {
         "label": "Marchi",
@@ -2798,7 +2836,7 @@
       }
     ],
     "epoch_it": "XX secolo",
-    "material_it": "argento 800; manici in materiale scuro da verificare",
+    "material_it": "argento 800; manici in materiale scuro",
     "epoch_en": "20th century",
     "epoch_fr": "XXe siècle",
     "material_en": "800 silver; dark handle",
@@ -3923,7 +3961,7 @@
     "title_en": "Landscape with Mediterranean vegetation and a banana tree",
     "title_fr": "Paysage à la végétation méditerranéenne et au bananier",
     "dimensions": "",
-    "description_it": "Suggestivo dipinto raffigurante un rigoglioso paesaggio dominato da una ricca vegetazione, con un grande banano al centro della composizione, alberi e fioriture che animano il primo piano.\n\nLa pittura è caratterizzata da una pennellata materica e vivace, particolarmente evidente nella resa delle fronde, dell’erba e dei fiori. La varietà delle tonalità verdi è ravvivata dai delicati colori del cielo e dalle note rosse e rosate della vegetazione fiorita.\n\nLa composizione restituisce l’atmosfera luminosa e spontanea di un giardino mediterraneo o di un paesaggio dal clima mite, con un’impostazione naturalistica tipica della pittura di paesaggio tra la fine del XIX e la prima metà del XX secolo.\n\nIl dipinto è presentato entro un’importante cornice dorata modanata, che valorizza la luminosità dell’opera.\n\nDalla fotografia frontale non è visibile una firma; eviterei quindi, al momento, attribuzioni specifiche o una datazione troppo precisa.",
+    "description_it": "Suggestivo dipinto raffigurante un rigoglioso paesaggio dominato da una ricca vegetazione, con un grande banano al centro della composizione, alberi e fioriture che animano il primo piano.\n\nLa pittura è caratterizzata da una pennellata materica e vivace, particolarmente evidente nella resa delle fronde, dell’erba e dei fiori. La varietà delle tonalità verdi è ravvivata dai delicati colori del cielo e dalle note rosse e rosate della vegetazione fiorita.\n\nLa composizione restituisce l’atmosfera luminosa e spontanea di un giardino mediterraneo o di un paesaggio dal clima mite, con un’impostazione naturalistica tipica della pittura di paesaggio tra la fine del XIX e la prima metà del XX secolo.\n\nIl dipinto è presentato entro un’importante cornice dorata modanata, che valorizza la luminosità dell’opera.\n\nDalla fotografia frontale non è visibile una firma; non si propone quindi, al momento, un’attribuzione specifica né una datazione troppo precisa.",
     "description_en": "An evocative painting of a lush landscape dominated by rich vegetation, with a large banana tree at the centre of the composition and trees and flowering plants enlivening the foreground.\n\nThe painting is characterised by a lively, textured brushstroke, particularly evident in the rendering of the foliage, grass and flowers. The variety of greens is brightened by the soft colours of the sky and by the red and pink notes of the flowering vegetation.\n\nThe composition conveys the luminous, spontaneous atmosphere of a Mediterranean garden or a landscape with a mild climate, with a naturalistic approach typical of landscape painting between the late nineteenth and the first half of the twentieth century.\n\nThe painting is presented in an important moulded gilt frame that enhances the luminosity of the work.\n\nNo signature is visible in the front photograph; no specific attribution or precise dating is therefore proposed at present.",
     "description_fr": "Évocateur tableau représentant un paysage luxuriant dominé par une riche végétation, avec un grand bananier au centre de la composition, des arbres et des floraisons qui animent le premier plan.\n\nLa peinture se caractérise par une touche vive et empâtée, particulièrement sensible dans le rendu des frondaisons, de l’herbe et des fleurs. La variété des verts est ravivée par les couleurs délicates du ciel et par les notes rouges et rosées de la végétation fleurie.\n\nLa composition restitue l’atmosphère lumineuse et spontanée d’un jardin méditerranéen ou d’un paysage au climat doux, avec une approche naturaliste typique de la peinture de paysage entre la fin du XIXe siècle et la première moitié du XXe siècle.\n\nLe tableau est présenté dans un important cadre doré mouluré, qui met en valeur la luminosité de l’œuvre.\n\nAucune signature n’est visible sur la photographie de face ; aucune attribution précise ni datation trop étroite n’est donc proposée pour le moment.",
     "images": [
@@ -3933,7 +3971,7 @@
     "specs_it": [
       {
         "label": "Tecnica",
-        "value": "presumibilmente olio su tela o tavola, da verificare dal retro"
+        "value": "presumibilmente olio su tela o tavola"
       },
       {
         "label": "Soggetto",
@@ -3941,14 +3979,14 @@
       },
       {
         "label": "Epoca",
-        "value": "presumibilmente fine XIX – prima metà XX secolo Dimensioni con cornice:"
+        "value": "presumibilmente fine XIX – prima metà XX secolo"
       },
       {
         "label": "Cornice",
         "value": "legno dorato modanato"
       }
     ],
-    "epoch_it": "presumibilmente fine XIX – prima metà XX secolo Dimensioni con cornice:",
+    "epoch_it": "presumibilmente fine XIX – prima metà XX secolo",
     "epoch_en": "Probably late 19th – first half of the 20th century",
     "epoch_fr": "Probablement fin du XIXe – première moitié du XXe siècle",
     "specs_en": [
@@ -3997,7 +4035,7 @@
     "title_en": "Pastoral landscape with figures and livestock",
     "title_fr": "Paysage pastoral avec figures et troupeaux",
     "dimensions": "Dimensioni con cornice: H 61 × L 83 cm",
-    "description_it": "Ampio paesaggio di gusto classico raffigurante una veduta pastorale animata da figure, greggi e armenti.\n\nLa composizione si sviluppa in profondità: in primo piano, lungo un sentiero ombreggiato, alcuni pastori conducono gli animali; sulla destra un corso d’acqua accompagna lo sguardo verso la vallata, mentre sul rilievo in lontananza si distingue un borgo fortificato con architetture e torri.\n\nLa grande massa arborea sulla sinistra crea un efficace contrasto chiaroscurale con il cielo luminoso e con l’ampio orizzonte centrale. La costruzione scenografica del paesaggio, la presenza delle rovine e delle architetture lontane e le piccole figure pastorali richiamano la tradizione del paesaggio classico europeo.\n\nIl dipinto è racchiuso in un'importante cornice dorata riccamente modanata e decorata.\n\nDalla fotografia non è visibile una firma; eviterei quindi per il momento un’attribuzione specifica e anche una datazione troppo precisa senza esaminare retro, supporto e superficie pittorica.",
+    "description_it": "Ampio paesaggio di gusto classico raffigurante una veduta pastorale animata da figure, greggi e armenti.\n\nLa composizione si sviluppa in profondità: in primo piano, lungo un sentiero ombreggiato, alcuni pastori conducono gli animali; sulla destra un corso d’acqua accompagna lo sguardo verso la vallata, mentre sul rilievo in lontananza si distingue un borgo fortificato con architetture e torri.\n\nLa grande massa arborea sulla sinistra crea un efficace contrasto chiaroscurale con il cielo luminoso e con l’ampio orizzonte centrale. La costruzione scenografica del paesaggio, la presenza delle rovine e delle architetture lontane e le piccole figure pastorali richiamano la tradizione del paesaggio classico europeo.\n\nIl dipinto è racchiuso in un'importante cornice dorata riccamente modanata e decorata.\n\nDalla fotografia non è visibile una firma; non si propone quindi, per il momento, un’attribuzione specifica né una datazione troppo precisa, in attesa dell’esame del retro, del supporto e della superficie pittorica.",
     "description_en": "A broad landscape in the classical taste, depicting a pastoral view animated by figures, flocks and herds.\n\nThe composition recedes in depth: in the foreground, along a shaded path, shepherds lead their animals; on the right a stream draws the eye towards the valley, while on the distant hill a fortified village with buildings and towers can be made out.\n\nThe large mass of trees on the left creates an effective chiaroscuro contrast with the bright sky and the broad central horizon. The scenographic construction of the landscape, the ruins and distant buildings and the small pastoral figures recall the tradition of the European classical landscape.\n\nThe painting is set in an important, richly moulded and decorated gilt frame.\n\nNo signature is visible in the photograph; no specific attribution or precise dating is therefore proposed at present, pending examination of the back, support and paint surface.",
     "description_fr": "Ample paysage de goût classique représentant une vue pastorale animée de figures, de troupeaux de moutons et de bétail.\n\nLa composition se développe en profondeur : au premier plan, le long d’un chemin ombragé, des bergers conduisent les animaux ; sur la droite, un cours d’eau accompagne le regard vers la vallée, tandis que sur la hauteur, au loin, se distingue un bourg fortifié avec ses architectures et ses tours.\n\nLa grande masse d’arbres sur la gauche crée un efficace contraste de clair-obscur avec le ciel lumineux et l’ample horizon central. La construction scénographique du paysage, la présence de ruines et d’architectures lointaines et les petites figures pastorales évoquent la tradition du paysage classique européen.\n\nLe tableau est présenté dans un important cadre doré richement mouluré et orné.\n\nAucune signature n’est visible sur la photographie ; aucune attribution précise ni datation trop étroite n’est donc proposée pour le moment, dans l’attente d’un examen du revers, du support et de la surface picturale.",
     "images": [
@@ -4006,12 +4044,8 @@
     "status": "available",
     "specs_it": [
       {
-        "label": "La composizione si sviluppa in profondità",
-        "value": "in primo piano, lungo un sentiero ombreggiato, alcuni pastori conducono gli animali; sulla destra un corso d’acqua accompagna lo sguardo verso la vallata, mentre sul rilievo in lontananza si distingue un borgo fortificato con architetture e torri. La grande massa arborea sulla sinistra crea un efficace contrasto chiaroscurale con il cielo luminoso e con l’ampio orizzonte centrale. La costruzione scenografica del paesaggio, la presenza delle rovine e delle architetture lontane e le piccole figure pastorali richiamano la tradizione del paesaggio classico europeo. Il dipinto è racchiuso in un'importante cornice dorata riccamente modanata e decorata. Dalla fotografia non è visibile una firma; eviterei quindi per il momento un’attribuzione specifica e anche una datazione troppo precisa senza esaminare retro, supporto e superficie pittorica."
-      },
-      {
         "label": "Tecnica",
-        "value": "presumibilmente olio su tela, da verificare"
+        "value": "presumibilmente olio su tela"
       },
       {
         "label": "Soggetto",
@@ -4020,10 +4054,6 @@
       {
         "label": "Stile",
         "value": "paesaggio di gusto classico"
-      },
-      {
-        "label": "Epoca",
-        "value": "da verificare"
       },
       {
         "label": "Dimensioni con cornice",
@@ -4103,7 +4133,7 @@
     "specs_it": [
       {
         "label": "Epoca",
-        "value": "presumibilmente XIX secolo, da verificare"
+        "value": "presumibilmente XIX secolo"
       },
       {
         "label": "Tipologia",
@@ -4114,10 +4144,6 @@
         "value": "episodi tratti dalle Favole di Fedro"
       },
       {
-        "label": "Tecnica",
-        "value": "da verificare"
-      },
-      {
         "label": "Composizione",
         "value": "2 arazzi pendant"
       },
@@ -4126,7 +4152,7 @@
         "value": "sottile cornice dorata"
       }
     ],
-    "epoch_it": "presumibilmente XIX secolo, da verificare",
+    "epoch_it": "presumibilmente XIX secolo",
     "epoch_en": "Probably 19th century",
     "epoch_fr": "Probablement XIXe siècle",
     "dimensions_en": "H 230 × W 100 cm each",
@@ -4374,7 +4400,7 @@
     "category_fr": "Mobilier",
     "title_it": "Scrittorio detto “Mazzarino”, rocchetto - Lombardia, inizi XVIII secolo",
     "title_en": "Mazarine Desk (“rocchetto”), Lombardy, Early 18th Century",
-    "title_fr": "Bureau dit Mazarine (« rocchetto »), Lombardie, début du XVIIIe siècle",
+    "title_fr": "Bureau Mazarin (« rocchetto »), Lombardie, début du XVIIIe siècle",
     "dimensions": "",
     "description_it": "Importante scrittorio lombardo detto “Mazzarino”, risalente agli inizi del XVIII secolo, caratterizzato da una struttura architettonica articolata e da una ricca decorazione in radica e legni impiallacciati, elegantemente contrastati da elementi ebanizzati.\n\nIl fronte è organizzato attorno al vano centrale, affiancato da due corpi laterali con serie di cassetti a profilo mosso. La parte superiore è completata da un'alzata composta da numerosi piccoli cassetti, anch'essi impreziositi dalla ricca marezzatura della radica.\n\nLa struttura è scandita da montanti e gambe tornite ebanizzate, raccordate inferiormente da traverse sagomate. Le numerose bocchette decorative in metallo dorato arricchiscono ulteriormente il fronte e sottolineano il carattere prestigioso del mobile.\n\nDi particolare interesse la qualità dell'impiallacciatura, con venature della radica accuratamente selezionate e disposte secondo effetti simmetrici e decorativi. La lavorazione dei fianchi e l'articolazione della struttura conferiscono allo scrittorio una forte presenza scultorea e testimoniano l'alto livello dell'ebanisteria lombarda dell'epoca.",
     "description_en": "An important Lombard desk of the type known as “Mazzarino” (Mazarine), dating from the early eighteenth century, with an articulated architectural structure and rich decoration in burr and veneered woods, elegantly contrasted by ebonised elements.\n\nThe front is arranged around the central kneehole, flanked by two side sections with tiers of drawers with shaped fronts. The upper part is completed by a superstructure of numerous small drawers, also enhanced by the rich figuring of the burr.\n\nThe structure is articulated by ebonised turned uprights and legs, joined below by shaped stretchers. The many decorative gilt-metal escutcheons further enrich the front and underline the prestigious character of the piece.\n\nThe quality of the veneering is of particular interest, with carefully selected burr veneers arranged in symmetrical and decorative patterns. The treatment of the sides and the articulation of the structure give the desk a strong sculptural presence and bear witness to the high standard of Lombard cabinetmaking of the period.",
@@ -5372,11 +5398,11 @@
       },
       {
         "label": "Stile",
-        "value": "gusto Luigi Filippo / storicista, da verificare dal vivo"
+        "value": "gusto Luigi Filippo / storicista"
       }
     ],
     "epoch_it": "probabilmente XIX secolo",
-    "style_it": "gusto Luigi Filippo / storicista, da verificare dal vivo",
+    "style_it": "gusto Luigi Filippo / storicista",
     "material_it": "noce, radica e altri legni impiallacciati, specchio, tessuto, metallo",
     "epoch_en": "Probably 19th century",
     "epoch_fr": "Probablement XIXe siècle",
@@ -6408,7 +6434,7 @@
     "title_it": "“Maternità” — Grafica d’autore firmata e numerata 66/70, 1974",
     "category_it": "Stampe e opere su carta",
     "dimensions": "H 66 × L 48 cm",
-    "description_it": "Raffinata opera grafica su carta raffigurante una maternità, realizzata nel 1974 e appartenente a una tiratura limitata di 70 esemplari, di cui questo foglio reca la numerazione 66/70.\n\nLa composizione rappresenta una figura materna che accoglie tra le braccia un bambino addormentato. Le due figure sono costruite attraverso un tratto rapido, essenziale ed espressivo, con linee nere decise e leggere sovrapposizioni tonali. Il volto allungato della madre, appena delineato, domina la composizione mentre il bambino è raccolto nella parte inferiore, creando un'immagine intima e delicata incentrata sul legame materno.\n\nL'impostazione stilizzata, l'economia del segno e la deformazione volutamente elegante delle figure sono caratteristiche della ricerca figurativa della seconda metà del Novecento. L'ampio spazio chiaro lasciato attorno ai soggetti accentua ulteriormente la forza del disegno e conferisce all'opera un carattere moderno ed essenziale.\n\nSul margine inferiore sono presenti a matita il titolo “Maternità”, la numerazione 66/70 e la firma dell'artista. All'interno della composizione compare inoltre una firma accompagnata dalla data ’74. In alto a destra è presente una dedica manoscritta personale riferita alla nascita di Chiara, elemento che documenta la storia privata dell'esemplare.\n\nL'opera è conservata sotto vetro, incorniciata con ampio passe-partout chiaro e cornice in legno dorato, impreziosita da un sottile profilo interno color bordeaux.\n\nPer la sua delicatezza e per l'immediatezza del soggetto, l'opera si presta particolarmente a camere, salotti e ambienti raccolti, ma può essere inserita anche in interni contemporanei grazie alla semplicità della composizione grafica.\n\nEPOCA\n1974\n\nSTILE\nFigurativo moderno, seconda metà del XX secolo\n\nLAVORAZIONE\nOpera grafica su carta in tiratura limitata, esemplare 66/70, firmata e datata. Tecnica di stampa da verificare dal vivo.\n\nMATERIALE\nCarta, vetro, passe-partout e cornice in legno dorato\n\nDIMENSIONI",
+    "description_it": "Raffinata opera grafica su carta raffigurante una maternità, realizzata nel 1974 e appartenente a una tiratura limitata di 70 esemplari, di cui questo foglio reca la numerazione 66/70.\n\nLa composizione rappresenta una figura materna che accoglie tra le braccia un bambino addormentato. Le due figure sono costruite attraverso un tratto rapido, essenziale ed espressivo, con linee nere decise e leggere sovrapposizioni tonali. Il volto allungato della madre, appena delineato, domina la composizione mentre il bambino è raccolto nella parte inferiore, creando un'immagine intima e delicata incentrata sul legame materno.\n\nL'impostazione stilizzata, l'economia del segno e la deformazione volutamente elegante delle figure sono caratteristiche della ricerca figurativa della seconda metà del Novecento. L'ampio spazio chiaro lasciato attorno ai soggetti accentua ulteriormente la forza del disegno e conferisce all'opera un carattere moderno ed essenziale.\n\nSul margine inferiore sono presenti a matita il titolo “Maternità”, la numerazione 66/70 e la firma dell'artista. All'interno della composizione compare inoltre una firma accompagnata dalla data ’74. In alto a destra è presente una dedica manoscritta personale riferita alla nascita di Chiara, elemento che documenta la storia privata dell'esemplare.\n\nL'opera è conservata sotto vetro, incorniciata con ampio passe-partout chiaro e cornice in legno dorato, impreziosita da un sottile profilo interno color bordeaux.\n\nPer la sua delicatezza e per l'immediatezza del soggetto, l'opera si presta particolarmente a camere, salotti e ambienti raccolti, ma può essere inserita anche in interni contemporanei grazie alla semplicità della composizione grafica.\n\nEPOCA\n1974\n\nSTILE\nFigurativo moderno, seconda metà del XX secolo\n\nLAVORAZIONE\nOpera grafica su carta in tiratura limitata, esemplare 66/70, firmata e datata.\n\nMATERIALE\nCarta, vetro, passe-partout e cornice in legno dorato\n\nDIMENSIONI",
     "images": [
       "assets/images/A078/A078-01.webp",
       "assets/images/A078/A078-02.webp",
@@ -6843,12 +6869,12 @@
       },
       {
         "label": "Materiale",
-        "value": "onice rosa, attribuzione da confermare"
+        "value": "probabilmente onice rosa"
       }
     ],
     "epoch_it": "seconda metà del XX secolo",
     "style_it": "classico / decorativo",
-    "material_it": "onice rosa, attribuzione da confermare",
+    "material_it": "probabilmente onice rosa",
     "description_en": "Elegant pair of decorative obelisks in natural stone, probably pink onyx, with striking vertical veining in shades of pink, salmon, cream and white.\n\nThe slender, geometric form follows the classic obelisk, with smooth polished surfaces that bring out the natural translucency and rich colour banding of the stone. The veining differs between the two pieces, confirming the natural individuality of the material and creating a matched but not identical pair.\n\nDecorative objects of strong presence, suited to both classic and contemporary interiors, and particularly striking in natural light.",
     "description_fr": "Élégante paire d’obélisques décoratifs en pierre naturelle, vraisemblablement de l’onyx rose, aux veines verticales saisissantes dans les tons rose, saumon, crème et blanc.\n\nLeur forme élancée et géométrique reprend celle de l’obélisque classique, avec des surfaces adoucies et polies qui mettent particulièrement en valeur la translucidité naturelle et la riche stratification colorée de la pierre. Les veines diffèrent d’un exemplaire à l’autre, confirmant l’unicité naturelle du matériau et formant une paire assortie mais non parfaitement identique.\n\nDes objets décoratifs d’une forte présence, adaptés aux intérieurs classiques comme contemporains, particulièrement spectaculaires à la lumière naturelle.",
     "title_en": "Pair of Decorative Pink Onyx Obelisks",
@@ -7531,7 +7557,7 @@
     "specs_it": [
       {
         "label": "Epoca",
-        "value": "XVIII secolo / da verificare su esame diretto"
+        "value": "probabilmente XVIII secolo"
       },
       {
         "label": "Stile",
@@ -7550,7 +7576,7 @@
         "value": "4 incisioni"
       }
     ],
-    "epoch_it": "XVIII secolo / da verificare su esame diretto",
+    "epoch_it": "probabilmente XVIII secolo",
     "style_it": "Inglese settecentesco",
     "material_it": "Carta, vetro e cornice in legno",
     "description_en": "Decorative set of four engravings depicting illustrious figures from English history, shown half-length within elaborate oval frames and accompanied by allegorical, heraldic and symbolic elements.\n\nThe compositions, in eighteenth-century taste, show a refined graphic design with rich hatching and an interesting ornamental scheme.\n\nAll four are presented in matching moulded black frames, forming a coherent and strikingly decorative group, particularly suited to a library, a study or a classic interior.",
@@ -8768,7 +8794,7 @@
     "title_it": "Coppia di vasi cinesi con coperchio decorati con draghi",
     "category_it": "Ceramiche e porcellane",
     "dimensions": "ciascuna potiche circa H 17 × Ø 15 cm",
-    "description_it": "Coppia di vasi orientali in porcellana invetriata, caratterizzati da una tonalità verde celadon e decorazione in blu sotto vetrina. Il corpo globulare è ornato da grandi draghi sinuosi tra motivi floreali e vegetali stilizzati, secondo il repertorio decorativo tradizionale cinese.\n\nI coperchi presentano bordo sagomato e presa ad anello, con fasce ornamentali geometriche che si ripetono sul collo e alla base. La lavorazione mostra irregolarità e variazioni nella decorazione e nella superficie, caratteristiche di una produzione artigianale.\n\nLa coppia è particolarmente decorativa e interessante per l'abbinamento dei due esemplari. Dalle sole fotografie non è possibile stabilire con sicurezza l'epoca di produzione; eviterei quindi di attribuirli a una dinastia o a un periodo antico preciso senza esame diretto.",
+    "description_it": "Coppia di vasi orientali in porcellana invetriata, caratterizzati da una tonalità verde celadon e decorazione in blu sotto vetrina. Il corpo globulare è ornato da grandi draghi sinuosi tra motivi floreali e vegetali stilizzati, secondo il repertorio decorativo tradizionale cinese.\n\nI coperchi presentano bordo sagomato e presa ad anello, con fasce ornamentali geometriche che si ripetono sul collo e alla base. La lavorazione mostra irregolarità e variazioni nella decorazione e nella superficie, caratteristiche di una produzione artigianale.\n\nLa coppia è particolarmente decorativa e interessante per l'abbinamento dei due esemplari. Dalle sole fotografie non è possibile stabilire con sicurezza l'epoca di produzione; non si attribuisce quindi una dinastia o un periodo antico preciso senza esame diretto.",
     "images": [
       "assets/images/A106/A106-01.webp",
       "assets/images/A106/A106-02.webp",
@@ -9040,7 +9066,7 @@
     "specs_it": [
       {
         "label": "Epoca",
-        "value": "seconda metà del XX secolo, da confermare"
+        "value": "probabilmente seconda metà del XX secolo"
       },
       {
         "label": "Stile",
@@ -9055,7 +9081,7 @@
         "value": "legno, finitura ebanizzata e dorata, specchio"
       }
     ],
-    "epoch_it": "seconda metà del XX secolo, da confermare",
+    "epoch_it": "probabilmente seconda metà del XX secolo",
     "style_it": "neoclassico / decorativo",
     "material_it": "legno, finitura ebanizzata e dorata, specchio",
     "description_en": "Rectangular mirror in the Neoclassical taste, with an important wooden frame in an ebonised black finish with gilt mouldings.\n\nThe frame is enriched on all four sides by large applied gilt circular medallions decorated with stylised geometric motifs. The dark surface is deliberately textured and irregular, creating an elegant contrast with the gilt elements and giving the mirror a strong decorative character.\n\nA gilt inner fillet frames the glass with a simple, regular line. A striking furnishing piece, suited to classic and contemporary interiors alike.",
@@ -9225,10 +9251,6 @@
       {
         "label": "Artista",
         "value": "Paolo Paradiso"
-      },
-      {
-        "label": "Materiale/Tecnica",
-        "value": "da confermare"
       },
       {
         "label": "Dimensioni complessive",
@@ -9414,7 +9436,7 @@
     "specs_it": [
       {
         "label": "Epoca",
-        "value": "XIX secolo / inizi XX secolo, da confermare"
+        "value": "probabilmente XIX secolo / inizi XX secolo"
       },
       {
         "label": "Stile",
@@ -9437,7 +9459,7 @@
         "value": "H 31 × L 57 × P 34 cm"
       }
     ],
-    "epoch_it": "XIX secolo / inizi XX secolo, da confermare",
+    "epoch_it": "probabilmente XIX secolo / inizi XX secolo",
     "style_it": "classico",
     "material_it": "legno, metallo, inserti neri con decorazione dorata",
     "description_en": "Elegant folding table-top writing box in wood, with a compact structure that opens to reveal an elaborate interior arranged in numerous pigeonholes and compartments.\n\nThe central section has several dividers for documents and writing accessories, flanked by two opening side elements, also fitted with pockets and compartments. The hinged front panel forms a practical writing surface.\n\nThe black inserts on the writing surface and inside the top lid, enhanced by fine gilt foliate decoration, are particularly refined. Hinges, catches and other metal fittings complete the structure.\n\nThe wood has warm reddish-brown tones.",
@@ -9681,7 +9703,7 @@
       },
       {
         "label": "Tecnica",
-        "value": "tecnica grafica su carta, da verificare"
+        "value": "tecnica grafica su carta"
       },
       {
         "label": "Soggetto",
@@ -9897,10 +9919,6 @@
     "status": "available",
     "specs_it": [
       {
-        "label": "Epoca",
-        "value": "da verificare"
-      },
-      {
         "label": "Stile",
         "value": "Paesaggio classico / pastorale"
       },
@@ -9994,10 +10012,6 @@
       {
         "label": "Soggetto",
         "value": "cavallo “Charlie” con cavaliere e cane"
-      },
-      {
-        "label": "Tecnica",
-        "value": "da verificare dal vivo"
       },
       {
         "label": "Materiale",
@@ -10289,7 +10303,7 @@
       },
       {
         "label": "Tecnica",
-        "value": "olio su tela, da confermare dal retro"
+        "value": "probabilmente olio su tela"
       },
       {
         "label": "Soggetto",
@@ -10428,7 +10442,7 @@
       },
       {
         "label": "Dimensioni indicative ciascuna",
-        "value": "H 38 × L 60 × P 27 cm circa – da verificare"
+        "value": "H 38 × L 60 × P 27 cm circa"
       }
     ],
     "epoch_it": "XVIII – primo XIX secolo",
@@ -10522,12 +10536,12 @@
   },
   "A126": {
     "category_key": "sculptures",
-    "title_it": "Paolo Troubetzkoy (1866–1938), Cowboy su cavallo che scalcia",
+    "title_it": "Attribuito a Paolo Troubetzkoy (1866–1938) - Cowboy su cavallo che scalcia",
     "category_it": "Sculture",
     "category_en": "Sculptures",
     "category_fr": "Sculptures",
     "dimensions": "H 37 × L 20 × P 27 cm",
-    "description_it": "Importante scultura equestre in bronzo patinato di Paolo Troubetzkoy (Intra, 1866 – Pallanza, 1938), raffigurante un cowboy su un cavallo nell’atto di scalciare.\n\nLa composizione, di grande dinamismo, mostra il cavallo con il capo fortemente abbassato e il corpo in tensione, mentre il cavaliere trattiene le redini con una mano e protende energicamente l’altro braccio. Il modellato rapido e vibrante, la superficie movimentata e l’immediatezza della rappresentazione sono caratteristiche della produzione scultorea di Troubetzkoy.\n\nIl soggetto trova preciso riscontro nel modello “Cowboy su cavallo che scalcia” conservato in gesso presso il Museo del Paesaggio di Verbania (inv. T n. 76), opera appartenente alla produzione tarda dell’artista e databile agli anni Trenta.\n\nEsemplare in bronzo a patina scura, firmato sulla base. La base naturalistica è modellata unitamente alla composizione e riproduce il terreno sul quale si svolge la scena.",
+    "description_it": "Importante scultura equestre in bronzo patinato attribuita a Paolo Troubetzkoy (Intra, 1866 – Pallanza, 1938), raffigurante un cowboy su un cavallo nell’atto di scalciare.\n\nLa composizione, di grande dinamismo, mostra il cavallo con il capo fortemente abbassato e il corpo in tensione, mentre il cavaliere trattiene le redini con una mano e protende energicamente l’altro braccio. Il modellato rapido e vibrante, la superficie movimentata e l’immediatezza della rappresentazione sono caratteristiche della produzione scultorea di Troubetzkoy.\n\nIl soggetto trova preciso riscontro nel modello “Cowboy su cavallo che scalcia” conservato in gesso presso il Museo del Paesaggio di Verbania (inv. T n. 76), opera appartenente alla produzione tarda dell’artista e databile agli anni Trenta.\n\nEsemplare in bronzo a patina scura, firmato sulla base. La base naturalistica è modellata unitamente alla composizione e riproduce il terreno sul quale si svolge la scena.",
     "images": [
       "assets/images/A126/A126-01.webp",
       "assets/images/A126/A126-02.webp",
@@ -10541,8 +10555,8 @@
     "status": "available",
     "specs_it": [
       {
-        "label": "Autore",
-        "value": "Paolo Troubetzkoy (1866–1938)"
+        "label": "Attribuzione",
+        "value": "attribuito a Paolo Troubetzkoy (1866–1938)"
       },
       {
         "label": "Soggetto",
@@ -10567,10 +10581,10 @@
     ],
     "epoch_it": "circa 1930–1937",
     "material_it": "bronzo patinato",
-    "description_en": "Important equestrian sculpture in patinated bronze by Paolo Troubetzkoy (Intra, 1866 – Pallanza, 1938), depicting a cowboy on a bucking horse.\n\nThe highly dynamic composition shows the horse with its head sharply lowered and its body taut, while the rider holds the reins in one hand and energetically thrusts out the other arm. The rapid, vibrant modelling, the animated surface and the immediacy of the representation are characteristic of Troubetzkoy’s sculpture.\n\nThe subject corresponds precisely to the plaster model “Cowboy su cavallo che scalcia” held at the Museo del Paesaggio in Verbania (inv. T no. 76), a work from the artist’s late production datable to the 1930s.\n\nCast in bronze with a dark patina, signed on the base. The naturalistic base is modelled together with the composition and reproduces the ground on which the scene takes place.",
-    "description_fr": "Importante sculpture équestre en bronze patiné de Paolo Troubetzkoy (Intra, 1866 – Pallanza, 1938), représentant un cow-boy sur un cheval qui rue.\n\nLa composition, d’un grand dynamisme, montre le cheval la tête fortement baissée et le corps tendu, tandis que le cavalier retient les rênes d’une main et tend énergiquement l’autre bras. Le modelé rapide et vibrant, la surface mouvementée et l’immédiateté de la représentation sont caractéristiques de la sculpture de Troubetzkoy.\n\nLe sujet correspond précisément au modèle en plâtre « Cowboy su cavallo che scalcia » conservé au Museo del Paesaggio de Verbania (inv. T n° 76), œuvre de la production tardive de l’artiste, datable des années 1930.\n\nExemplaire en bronze à patine sombre, signé sur la base. La base naturaliste est modelée avec la composition et reproduit le terrain sur lequel se déroule la scène.",
-    "title_en": "Paolo Troubetzkoy (1866–1938), Cowboy on a Bucking Horse",
-    "title_fr": "Paolo Troubetzkoy (1866–1938), Cow-boy sur un cheval qui rue",
+    "description_en": "Important equestrian sculpture in patinated bronze attributed to Paolo Troubetzkoy (Intra, 1866 – Pallanza, 1938), depicting a cowboy on a bucking horse.\n\nThe highly dynamic composition shows the horse with its head sharply lowered and its body taut, while the rider holds the reins in one hand and energetically thrusts out the other arm. The rapid, vibrant modelling, the animated surface and the immediacy of the representation are characteristic of Troubetzkoy’s sculpture.\n\nThe subject corresponds precisely to the plaster model “Cowboy su cavallo che scalcia” held at the Museo del Paesaggio in Verbania (inv. T no. 76), a work from the artist’s late production datable to the 1930s.\n\nCast in bronze with a dark patina, signed on the base. The naturalistic base is modelled together with the composition and reproduces the ground on which the scene takes place.",
+    "description_fr": "Importante sculpture équestre en bronze patiné attribuée à Paolo Troubetzkoy (Intra, 1866 – Pallanza, 1938), représentant un cow-boy sur un cheval qui rue.\n\nLa composition, d’un grand dynamisme, montre le cheval la tête fortement baissée et le corps tendu, tandis que le cavalier retient les rênes d’une main et tend énergiquement l’autre bras. Le modelé rapide et vibrant, la surface mouvementée et l’immédiateté de la représentation sont caractéristiques de la sculpture de Troubetzkoy.\n\nLe sujet correspond précisément au modèle en plâtre « Cowboy su cavallo che scalcia » conservé au Museo del Paesaggio de Verbania (inv. T n° 76), œuvre de la production tardive de l’artiste, datable des années 1930.\n\nExemplaire en bronze à patine sombre, signé sur la base. La base naturaliste est modelée avec la composition et reproduit le terrain sur lequel se déroule la scène.",
+    "title_en": "Attributed to Paolo Troubetzkoy (1866–1938) – Cowboy on a Bucking Horse",
+    "title_fr": "Attribué à Paolo Troubetzkoy (1866–1938) – Cow-boy sur un cheval qui rue",
     "epoch_en": "c. 1930–1937",
     "epoch_fr": "Vers 1930–1937",
     "material_en": "Patinated bronze",
@@ -10578,8 +10592,8 @@
     "dimensions_en": "H 37 × W 20 × D 27 cm",
     "specs_en": [
       {
-        "label": "Artist",
-        "value": "Paolo Troubetzkoy (1866–1938)"
+        "label": "Attribution",
+        "value": "attributed to Paolo Troubetzkoy (1866–1938)"
       },
       {
         "label": "Subject",
@@ -10604,8 +10618,8 @@
     ],
     "specs_fr": [
       {
-        "label": "Artiste",
-        "value": "Paolo Troubetzkoy (1866–1938)"
+        "label": "Attribution",
+        "value": "attribué à Paolo Troubetzkoy (1866–1938)"
       },
       {
         "label": "Sujet",
