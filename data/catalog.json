@@ -11510,31 +11510,32 @@
   },
   "A134": {
     "category_key": "lighting",
-    "title_it": "Lampadario a cestello a due ordini in cristallo e perline con pendenti",
-    "title_en": "Two-Tier Beaded Crystal Basket Chandelier with Drop Pendants",
-    "title_fr": "Lustre corbeille à deux niveaux en cristal et perles, à pendeloques",
+    "title_it": "Lampadario a più luci con fiori in vetro, di gusto veneziano",
+    "title_en": "Multi-Light Chandelier with Glass Flower Shades, Venetian Taste",
+    "title_fr": "Lustre à plusieurs lumières à fleurs en verre, de goût vénitien",
     "category_it": "Illuminazione",
     "category_en": "Lighting",
     "category_fr": "Luminaires",
     "dimensions": "",
-    "description_it": "Lampadario a sospensione di gusto classico, a due ordini: una parte superiore a gabbia, ornata da festoni di perline di cristallo, e un ampio cestello inferiore guarnito da piastre sfaccettate, rosette e numerosi pendenti a goccia.\n\nI bracci portalampada con candele e coppette in cristallo si dispongono lungo il bordo del cestello, mentre sottili catene di perline e fiori in cristallo animano l’intera struttura. Al centro della base pende una sfera di cristallo sfaccettata.\n\nSospeso a catena con rosone a soffitto, è adatto a sale da pranzo, ingressi e ambienti di gusto classico.",
-    "description_en": "Classical-style pendant chandelier in two tiers: an upper cage-like section trimmed with swags of crystal beads, and a wide lower basket set with faceted plaques, rosettes and numerous drop pendants.\n\nCandle-style light arms with crystal drip cups are arranged along the rim of the basket, while slender bead chains and crystal flowers enliven the whole structure. A faceted crystal ball hangs at the centre of the base.\n\nHung from a chain with a ceiling canopy, it suits dining rooms, entrance halls and classical interiors.",
-    "description_fr": "Lustre à suspension de goût classique, à deux niveaux : une partie supérieure en forme de cage, ornée de festons de perles de cristal, et une large corbeille inférieure garnie de plaques à facettes, de rosettes et de nombreuses pendeloques.\n\nLes bras de lumière à bougies et coupelles en cristal se répartissent le long du bord de la corbeille, tandis que de fines chaînes de perles et des fleurs en cristal animent l’ensemble de la structure. Une boule de cristal à facettes pend au centre de la base.\n\nSuspendu à une chaîne avec rosace de plafond, il convient aux salles à manger, aux entrées et aux intérieurs de goût classique.",
+    "description_it": "Lampadario a sospensione a più luci, di gusto veneziano, con fusto centrale in metallo brunito ornato da elementi in vetro a balaustro e numerosi bracci in ferro scuro dal profilo sinuoso.\n\nOgni braccio, impreziosito alla base da una piccola rosetta in vetro, regge un portalampada con paralume in vetro lavorato a forma di fiore. Le luci sono disposte su più ordini e il lampadario si allarga verso il basso, con un effetto decorativo leggero e scenografico.\n\nSospeso a un gancio, è adatto a una sala da pranzo, a un ingresso o a un salone di gusto classico.",
+    "description_en": "Multi-light pendant chandelier in the Venetian taste, with a central stem in burnished metal decorated with glass baluster elements and numerous sinuous dark iron arms.\n\nEach arm, set off at its base by a small glass rosette, carries a light fitting with a flower-shaped worked-glass shade. The lights are arranged in several tiers and the chandelier widens towards the bottom, for a light, decorative and theatrical effect.\n\nHung from a hook, it suits a dining room, an entrance hall or a classical salon.",
+    "description_fr": "Lustre à suspension à plusieurs lumières, de goût vénitien, à fût central en métal bruni orné d’éléments en verre en forme de balustre et à de nombreux bras en fer sombre au profil sinueux.\n\nChaque bras, rehaussé à sa base d’une petite rosette en verre, porte une douille avec un abat-jour en verre travaillé en forme de fleur. Les lumières sont réparties sur plusieurs niveaux et le lustre s’élargit vers le bas, pour un effet décoratif léger et spectaculaire.\n\nSuspendu à un crochet, il convient à une salle à manger, à une entrée ou à un salon de goût classique.",
     "images": [
       "assets/images/A134/A134-01.webp",
       "assets/images/A134/A134-02.webp",
       "assets/images/A134/A134-03.webp",
       "assets/images/A134/A134-04.webp",
-      "assets/images/A134/A134-05.webp"
+      "assets/images/A134/A134-05.webp",
+      "assets/images/A134/A134-06.webp"
     ],
     "status": "available",
     "epoch_it": "XX secolo",
     "style_it": "Classico / revival",
-    "material_it": "Metallo e cristallo",
+    "material_it": "Ferro, metallo e vetro",
     "specs_it": [
       {
         "label": "Tipologia",
-        "value": "Lampadario a cestello"
+        "value": "Lampadario a più luci"
       },
       {
         "label": "Epoca",
@@ -11546,23 +11547,23 @@
       },
       {
         "label": "Lavorazione",
-        "value": "Perline, piastre, fiori e pendenti in cristallo"
+        "value": "Ferro, metallo e vetro lavorato a forma di fiore"
       },
       {
         "label": "Materiale",
-        "value": "Metallo e cristallo"
+        "value": "Ferro, metallo e vetro"
       }
     ],
     "epoch_en": "20th century",
     "epoch_fr": "XXe siècle",
     "style_en": "Classical / revival",
     "style_fr": "Classique / revival",
-    "material_en": "Metal and crystal",
-    "material_fr": "Métal et cristal",
+    "material_en": "Iron, metal and glass",
+    "material_fr": "Fer, métal et verre",
     "specs_en": [
       {
         "label": "Type",
-        "value": "Basket chandelier"
+        "value": "Multi-light chandelier"
       },
       {
         "label": "Period",
@@ -11574,17 +11575,17 @@
       },
       {
         "label": "Workmanship",
-        "value": "Crystal beads, plaques, flowers and pendants"
+        "value": "Iron, metal and flower-shaped worked glass"
       },
       {
         "label": "Material",
-        "value": "Metal and crystal"
+        "value": "Iron, metal and glass"
       }
     ],
     "specs_fr": [
       {
         "label": "Typologie",
-        "value": "Lustre corbeille"
+        "value": "Lustre à plusieurs lumières"
       },
       {
         "label": "Époque",
@@ -11596,11 +11597,11 @@
       },
       {
         "label": "Travail",
-        "value": "Perles, plaques, fleurs et pendeloques en cristal"
+        "value": "Fer, métal et verre travaillé en forme de fleur"
       },
       {
         "label": "Matériau",
-        "value": "Métal et cristal"
+        "value": "Fer, métal et verre"
       }
     ]
   }
