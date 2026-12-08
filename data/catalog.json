@@ -11408,5 +11408,200 @@
         "value": "Bois sculpté, rembourrage et tissu"
       }
     ]
+  },
+  "A133": {
+    "category_key": "lighting",
+    "title_it": "Grande lampadario a cestello in cristallo e perline con fiori in vetro azzurrato",
+    "title_en": "Large Beaded Crystal Basket Chandelier with Blue-Tinted Glass Flowers",
+    "title_fr": "Grand lustre corbeille en cristal et perles à fleurs de verre bleuté",
+    "category_it": "Illuminazione",
+    "category_en": "Lighting",
+    "category_fr": "Luminaires",
+    "dimensions": "",
+    "description_it": "Grande lampadario a sospensione a cestello di gusto classico, con ampia struttura a calotta in metallo interamente rivestita da fitte maglie di perline di cristallo, rosette e fiori in vetro dalle tonalità azzurrate, piastre sfaccettate e numerosi pendenti a goccia.\n\nLa composizione, articolata su più anelli concentrici, è completata da bracci portalampada con candele e coppette in vetro; al centro della base pende una grande sfera di cristallo sfaccettata, circondata da lunghe gocce. L’effetto della luce filtrata dai cristalli è particolarmente scenografico.\n\nIl lampadario è dotato di rosone a soffitto. Per proporzioni e ricchezza decorativa è adatto a una sala da pranzo, a un ingresso o a un salone di gusto classico.",
+    "description_en": "Large classical-style basket chandelier with a wide domed metal frame entirely covered in dense webs of crystal beads, rosettes and blue-tinted glass flowers, faceted plaques and numerous drop pendants.\n\nThe composition, arranged in several concentric rings, is completed by candle-style light arms with glass drip cups; at the centre of the base hangs a large faceted crystal ball surrounded by long drops. The effect of the light filtered through the crystals is particularly dramatic.\n\nThe chandelier comes with a ceiling canopy. With its proportions and decorative richness it suits a dining room, an entrance hall or a classical salon.",
+    "description_fr": "Grand lustre à suspension en forme de corbeille, de goût classique, à large structure en calotte en métal entièrement recouverte de fins réseaux de perles de cristal, de rosettes et de fleurs en verre aux tons bleutés, de plaques à facettes et de nombreuses pendeloques.\n\nLa composition, articulée en plusieurs anneaux concentriques, est complétée par des bras de lumière à bougies et coupelles en verre ; au centre de la base pend une grande boule de cristal à facettes, entourée de longues pampilles. L’effet de la lumière filtrée par les cristaux est particulièrement spectaculaire.\n\nLe lustre est doté d’une rosace de plafond. Par ses proportions et sa richesse décorative, il convient à une salle à manger, à une entrée ou à un salon de goût classique.",
+    "images": [
+      "assets/images/A133/A133-01.webp",
+      "assets/images/A133/A133-02.webp",
+      "assets/images/A133/A133-03.webp",
+      "assets/images/A133/A133-04.webp",
+      "assets/images/A133/A133-05.webp",
+      "assets/images/A133/A133-06.webp",
+      "assets/images/A133/A133-07.webp",
+      "assets/images/A133/A133-08.webp"
+    ],
+    "status": "available",
+    "epoch_it": "XX secolo",
+    "style_it": "Classico / revival",
+    "material_it": "Metallo, cristallo e vetro",
+    "specs_it": [
+      {
+        "label": "Tipologia",
+        "value": "Lampadario a cestello"
+      },
+      {
+        "label": "Epoca",
+        "value": "XX secolo"
+      },
+      {
+        "label": "Stile",
+        "value": "Classico / revival"
+      },
+      {
+        "label": "Lavorazione",
+        "value": "Perline, piastre, fiori e pendenti in cristallo e vetro"
+      },
+      {
+        "label": "Materiale",
+        "value": "Metallo, cristallo e vetro"
+      }
+    ],
+    "epoch_en": "20th century",
+    "epoch_fr": "XXe siècle",
+    "style_en": "Classical / revival",
+    "style_fr": "Classique / revival",
+    "material_en": "Metal, crystal and glass",
+    "material_fr": "Métal, cristal et verre",
+    "specs_en": [
+      {
+        "label": "Type",
+        "value": "Basket chandelier"
+      },
+      {
+        "label": "Period",
+        "value": "20th century"
+      },
+      {
+        "label": "Style",
+        "value": "Classical / revival"
+      },
+      {
+        "label": "Workmanship",
+        "value": "Crystal beads, plaques, flowers and pendants in crystal and glass"
+      },
+      {
+        "label": "Material",
+        "value": "Metal, crystal and glass"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Typologie",
+        "value": "Lustre corbeille"
+      },
+      {
+        "label": "Époque",
+        "value": "XXe siècle"
+      },
+      {
+        "label": "Style",
+        "value": "Classique / revival"
+      },
+      {
+        "label": "Travail",
+        "value": "Perles, plaques, fleurs et pendeloques en cristal et verre"
+      },
+      {
+        "label": "Matériau",
+        "value": "Métal, cristal et verre"
+      }
+    ]
+  },
+  "A134": {
+    "category_key": "lighting",
+    "title_it": "Lampadario a cestello a due ordini in cristallo e perline con pendenti",
+    "title_en": "Two-Tier Beaded Crystal Basket Chandelier with Drop Pendants",
+    "title_fr": "Lustre corbeille à deux niveaux en cristal et perles, à pendeloques",
+    "category_it": "Illuminazione",
+    "category_en": "Lighting",
+    "category_fr": "Luminaires",
+    "dimensions": "",
+    "description_it": "Lampadario a sospensione di gusto classico, a due ordini: una parte superiore a gabbia, ornata da festoni di perline di cristallo, e un ampio cestello inferiore guarnito da piastre sfaccettate, rosette e numerosi pendenti a goccia.\n\nI bracci portalampada con candele e coppette in cristallo si dispongono lungo il bordo del cestello, mentre sottili catene di perline e fiori in cristallo animano l’intera struttura. Al centro della base pende una sfera di cristallo sfaccettata.\n\nSospeso a catena con rosone a soffitto, è adatto a sale da pranzo, ingressi e ambienti di gusto classico.",
+    "description_en": "Classical-style pendant chandelier in two tiers: an upper cage-like section trimmed with swags of crystal beads, and a wide lower basket set with faceted plaques, rosettes and numerous drop pendants.\n\nCandle-style light arms with crystal drip cups are arranged along the rim of the basket, while slender bead chains and crystal flowers enliven the whole structure. A faceted crystal ball hangs at the centre of the base.\n\nHung from a chain with a ceiling canopy, it suits dining rooms, entrance halls and classical interiors.",
+    "description_fr": "Lustre à suspension de goût classique, à deux niveaux : une partie supérieure en forme de cage, ornée de festons de perles de cristal, et une large corbeille inférieure garnie de plaques à facettes, de rosettes et de nombreuses pendeloques.\n\nLes bras de lumière à bougies et coupelles en cristal se répartissent le long du bord de la corbeille, tandis que de fines chaînes de perles et des fleurs en cristal animent l’ensemble de la structure. Une boule de cristal à facettes pend au centre de la base.\n\nSuspendu à une chaîne avec rosace de plafond, il convient aux salles à manger, aux entrées et aux intérieurs de goût classique.",
+    "images": [
+      "assets/images/A134/A134-01.webp",
+      "assets/images/A134/A134-02.webp",
+      "assets/images/A134/A134-03.webp",
+      "assets/images/A134/A134-04.webp",
+      "assets/images/A134/A134-05.webp"
+    ],
+    "status": "available",
+    "epoch_it": "XX secolo",
+    "style_it": "Classico / revival",
+    "material_it": "Metallo e cristallo",
+    "specs_it": [
+      {
+        "label": "Tipologia",
+        "value": "Lampadario a cestello"
+      },
+      {
+        "label": "Epoca",
+        "value": "XX secolo"
+      },
+      {
+        "label": "Stile",
+        "value": "Classico / revival"
+      },
+      {
+        "label": "Lavorazione",
+        "value": "Perline, piastre, fiori e pendenti in cristallo"
+      },
+      {
+        "label": "Materiale",
+        "value": "Metallo e cristallo"
+      }
+    ],
+    "epoch_en": "20th century",
+    "epoch_fr": "XXe siècle",
+    "style_en": "Classical / revival",
+    "style_fr": "Classique / revival",
+    "material_en": "Metal and crystal",
+    "material_fr": "Métal et cristal",
+    "specs_en": [
+      {
+        "label": "Type",
+        "value": "Basket chandelier"
+      },
+      {
+        "label": "Period",
+        "value": "20th century"
+      },
+      {
+        "label": "Style",
+        "value": "Classical / revival"
+      },
+      {
+        "label": "Workmanship",
+        "value": "Crystal beads, plaques, flowers and pendants"
+      },
+      {
+        "label": "Material",
+        "value": "Metal and crystal"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Typologie",
+        "value": "Lustre corbeille"
+      },
+      {
+        "label": "Époque",
+        "value": "XXe siècle"
+      },
+      {
+        "label": "Style",
+        "value": "Classique / revival"
+      },
+      {
+        "label": "Travail",
+        "value": "Perles, plaques, fleurs et pendeloques en cristal"
+      },
+      {
+        "label": "Matériau",
+        "value": "Métal et cristal"
+      }
+    ]
   }
 }
