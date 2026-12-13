@@ -11510,28 +11510,29 @@
   },
   "A134": {
     "category_key": "lighting",
-    "title_it": "Lampadario a più luci con fiori in vetro, di gusto veneziano",
-    "title_en": "Multi-Light Chandelier with Glass Flower Shades, Venetian Taste",
-    "title_fr": "Lustre à plusieurs lumières à fleurs en verre, de goût vénitien",
+    "title_it": "Lampadario a più luci con fiori in vetro bianco latte, di gusto veneziano",
+    "title_en": "Multi-Light Chandelier with Milky-White Glass Flowers, Venetian Taste",
+    "title_fr": "Lustre à plusieurs lumières à fleurs en verre blanc laiteux, de goût vénitien",
     "category_it": "Illuminazione",
     "category_en": "Lighting",
     "category_fr": "Luminaires",
     "dimensions": "",
-    "description_it": "Lampadario a sospensione a più luci, di gusto veneziano, con fusto centrale in metallo brunito ornato da elementi in vetro a balaustro e numerosi bracci in ferro scuro dal profilo sinuoso.\n\nOgni braccio, impreziosito alla base da una piccola rosetta in vetro, regge un portalampada con paralume in vetro lavorato a forma di fiore. Le luci sono disposte su più ordini e il lampadario si allarga verso il basso, con un effetto decorativo leggero e scenografico.\n\nSospeso a un gancio, è adatto a una sala da pranzo, a un ingresso o a un salone di gusto classico.",
-    "description_en": "Multi-light pendant chandelier in the Venetian taste, with a central stem in burnished metal decorated with glass baluster elements and numerous sinuous dark iron arms.\n\nEach arm, set off at its base by a small glass rosette, carries a light fitting with a flower-shaped worked-glass shade. The lights are arranged in several tiers and the chandelier widens towards the bottom, for a light, decorative and theatrical effect.\n\nHung from a hook, it suits a dining room, an entrance hall or a classical salon.",
-    "description_fr": "Lustre à suspension à plusieurs lumières, de goût vénitien, à fût central en métal bruni orné d’éléments en verre en forme de balustre et à de nombreux bras en fer sombre au profil sinueux.\n\nChaque bras, rehaussé à sa base d’une petite rosette en verre, porte une douille avec un abat-jour en verre travaillé en forme de fleur. Les lumières sont réparties sur plusieurs niveaux et le lustre s’élargit vers le bas, pour un effet décoratif léger et spectaculaire.\n\nSuspendu à un crochet, il convient à une salle à manger, à une entrée ou à un salon de goût classique.",
+    "description_it": "Lampadario a sospensione a più luci, di gusto veneziano, con fusto centrale in metallo brunito ornato da elementi in vetro a balaustro e numerosi bracci in ferro scuro dal profilo sinuoso.\n\nOgni braccio, impreziosito alla base da una piccola rosetta in vetro, regge un portalampada con paralume a forma di fiore in vetro bianco latte (vetro opalino). Le luci sono disposte su più ordini e il lampadario si allarga verso il basso, con un effetto decorativo leggero e scenografico.\n\nLa prima immagine è una ricostruzione illustrativa (immagine indicativa) del lampadario senza imballo; le fotografie successive mostrano il pezzo reale, attualmente imballato in magazzino.\n\nSospeso a un gancio, è adatto a una sala da pranzo, a un ingresso o a un salone di gusto classico.",
+    "description_en": "Multi-light pendant chandelier in the Venetian taste, with a central stem in burnished metal decorated with glass baluster elements and numerous sinuous dark iron arms.\n\nEach arm, set off at its base by a small glass rosette, carries a light fitting with a flower-shaped shade in milky-white (opaline) glass. The lights are arranged in several tiers and the chandelier widens towards the bottom, for a light, decorative and theatrical effect.\n\nThe first image is an illustrative reconstruction (“immagine indicativa”) of the chandelier unwrapped; the following photographs show the actual piece, currently packed in storage.\n\nHung from a hook, it suits a dining room, an entrance hall or a classical salon.",
+    "description_fr": "Lustre à suspension à plusieurs lumières, de goût vénitien, à fût central en métal bruni orné d’éléments en verre en forme de balustre et à de nombreux bras en fer sombre au profil sinueux.\n\nChaque bras, rehaussé à sa base d’une petite rosette en verre, porte une douille avec un abat-jour en forme de fleur en verre blanc laiteux (opalin). Les lumières sont réparties sur plusieurs niveaux et le lustre s’élargit vers le bas, pour un effet décoratif léger et spectaculaire.\n\nLa première image est une reconstitution illustrative (« image indicative ») du lustre sans emballage ; les photographies suivantes montrent la pièce réelle, actuellement emballée en entrepôt.\n\nSuspendu à un crochet, il convient à une salle à manger, à une entrée ou à un salon de goût classique.",
     "images": [
       "assets/images/A134/A134-01.webp",
       "assets/images/A134/A134-02.webp",
       "assets/images/A134/A134-03.webp",
       "assets/images/A134/A134-04.webp",
       "assets/images/A134/A134-05.webp",
-      "assets/images/A134/A134-06.webp"
+      "assets/images/A134/A134-06.webp",
+      "assets/images/A134/A134-07.webp"
     ],
     "status": "available",
     "epoch_it": "XX secolo",
     "style_it": "Classico / revival",
-    "material_it": "Ferro, metallo e vetro",
+    "material_it": "Ferro, metallo e vetro bianco latte",
     "specs_it": [
       {
         "label": "Tipologia",
@@ -11547,19 +11548,19 @@
       },
       {
         "label": "Lavorazione",
-        "value": "Ferro, metallo e vetro lavorato a forma di fiore"
+        "value": "Ferro, metallo e vetro bianco latte lavorato a forma di fiore"
       },
       {
         "label": "Materiale",
-        "value": "Ferro, metallo e vetro"
+        "value": "Ferro, metallo e vetro bianco latte"
       }
     ],
     "epoch_en": "20th century",
     "epoch_fr": "XXe siècle",
     "style_en": "Classical / revival",
     "style_fr": "Classique / revival",
-    "material_en": "Iron, metal and glass",
-    "material_fr": "Fer, métal et verre",
+    "material_en": "Iron, metal and milky-white glass",
+    "material_fr": "Fer, métal et verre blanc laiteux",
     "specs_en": [
       {
         "label": "Type",
@@ -11575,11 +11576,11 @@
       },
       {
         "label": "Workmanship",
-        "value": "Iron, metal and flower-shaped worked glass"
+        "value": "Iron, metal and flower-shaped worked milky-white glass"
       },
       {
         "label": "Material",
-        "value": "Iron, metal and glass"
+        "value": "Iron, metal and milky-white glass"
       }
     ],
     "specs_fr": [
@@ -11597,11 +11598,11 @@
       },
       {
         "label": "Travail",
-        "value": "Fer, métal et verre travaillé en forme de fleur"
+        "value": "Fer, métal et verre blanc laiteux travaillé en forme de fleur"
       },
       {
         "label": "Matériau",
-        "value": "Fer, métal et verre"
+        "value": "Fer, métal et verre blanc laiteux"
       }
     ]
   }
