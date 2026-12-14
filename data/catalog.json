@@ -11791,5 +11791,470 @@
         "value": "Miroir A012"
       }
     ]
+  },
+  "A137": {
+    "category_key": "paintings",
+    "title_it": "Paesaggio marino con sole rosso e barche di pescatori, dipinto su tessuto con firma e data 1984",
+    "title_en": "Seascape with Red Sun and Fishing Boats, Painting on Fabric with Signature and Date 1984",
+    "title_fr": "Marine au soleil rouge et barques de pêcheurs, peinture sur tissu avec signature et date 1984",
+    "category_it": "Dipinti",
+    "category_en": "Paintings",
+    "category_fr": "Peintures",
+    "dimensions": "",
+    "description_it": "Dipinto su tessuto di formato orizzontale, raffigurante un paesaggio marino al calare del sole. Un grande disco solare rosso, circondato da un alone rosato finemente puntinato, domina il cielo color crema e si riflette su un mare dai toni rosa e malva.\n\nSulla linea dell’orizzonte si allinea una fila di piccole barche da pesca con i remi incrociati e le sagome dei pescatori; a sinistra, una costa rocciosa chiude la composizione, mentre in primo piano sottili steli e foglie di canne si stagliano sull’acqua. Le campiture piatte di colore, i contorni netti e il motivo del sole rosso richiamano il gusto delle stampe giapponesi, reinterpretato in chiave decorativa.\n\nIn basso a destra l’opera reca una firma a inchiostro, leggibile come «Slamet Riyanto», con la scritta «Indonesia» e la data «1984». La trama del tessuto è visibile in superficie.\n\nL’opera è presentata sotto vetro in una cornice nera. Per la gamma cromatica delicata è adatta a un salotto, a una camera o a uno studio.",
+    "description_en": "A horizontal painting on fabric depicting a seascape at sunset. A great red sun, surrounded by a finely stippled pink halo, dominates the cream sky and is reflected on a sea in pink and mauve tones.\n\nAlong the horizon a line of small fishing boats with crossed oars and the silhouettes of fishermen; on the left a rocky shore closes the composition, while in the foreground slender reed stems and leaves stand out against the water. The flat areas of colour, crisp outlines and the red-sun motif recall the taste of Japanese prints, reinterpreted in a decorative key.\n\nAt lower right the work bears an ink signature, read as “Slamet Riyanto”, with the inscription “Indonesia” and the date “1984”. The weave of the fabric is visible on the surface.\n\nThe work is presented under glass in a black frame. Its delicate colour range suits a living room, a bedroom or a study.",
+    "description_fr": "Peinture sur tissu de format horizontal représentant une marine au soleil couchant. Un grand disque solaire rouge, entouré d’un halo rosé finement pointillé, domine le ciel crème et se reflète sur une mer aux tons roses et mauves.\n\nSur la ligne d’horizon s’aligne une file de petites barques de pêche aux rames croisées, avec les silhouettes des pêcheurs ; à gauche, une côte rocheuse ferme la composition, tandis qu’au premier plan de fines tiges et feuilles de roseaux se détachent sur l’eau. Les aplats de couleur, les contours nets et le motif du soleil rouge rappellent le goût des estampes japonaises, réinterprété dans un esprit décoratif.\n\nEn bas à droite, l’œuvre porte une signature à l’encre, lue comme « Slamet Riyanto », avec l’inscription « Indonesia » et la date « 1984 ». La trame du tissu est visible en surface.\n\nL’œuvre est présentée sous verre dans un cadre noir. Par sa gamme chromatique délicate, elle convient à un salon, une chambre ou un bureau.",
+    "images": [
+      "assets/images/A137/A137-01.webp",
+      "assets/images/A137/A137-02.webp",
+      "assets/images/A137/A137-03.webp"
+    ],
+    "status": "available",
+    "specs_it": [
+      {
+        "label": "Soggetto",
+        "value": "Paesaggio marino con sole rosso e barche di pescatori"
+      },
+      {
+        "label": "Tecnica",
+        "value": "Dipinto su tessuto"
+      },
+      {
+        "label": "Iscrizione",
+        "value": "In basso a destra, leggibile come «Slamet Riyanto», «Indonesia 1984»"
+      },
+      {
+        "label": "Origine",
+        "value": "Indonesia (come riportato sull’opera)"
+      },
+      {
+        "label": "Epoca",
+        "value": "1984 (data riportata sull’opera)"
+      },
+      {
+        "label": "Cornice",
+        "value": "Cornice nera, sotto vetro"
+      }
+    ],
+    "specs_en": [
+      {
+        "label": "Subject",
+        "value": "Seascape with red sun and fishing boats"
+      },
+      {
+        "label": "Technique",
+        "value": "Painting on fabric"
+      },
+      {
+        "label": "Inscription",
+        "value": "Lower right, read as “Slamet Riyanto”, “Indonesia 1984”"
+      },
+      {
+        "label": "Origin",
+        "value": "Indonesia (as inscribed on the work)"
+      },
+      {
+        "label": "Period",
+        "value": "1984 (date inscribed on the work)"
+      },
+      {
+        "label": "Frame",
+        "value": "Black frame, under glass"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Sujet",
+        "value": "Marine au soleil rouge et barques de pêcheurs"
+      },
+      {
+        "label": "Technique",
+        "value": "Peinture sur tissu"
+      },
+      {
+        "label": "Inscription",
+        "value": "En bas à droite, lue comme « Slamet Riyanto », « Indonesia 1984 »"
+      },
+      {
+        "label": "Origine",
+        "value": "Indonésie (selon l’inscription sur l’œuvre)"
+      },
+      {
+        "label": "Époque",
+        "value": "1984 (date portée sur l’œuvre)"
+      },
+      {
+        "label": "Cadre",
+        "value": "Cadre noir, sous verre"
+      }
+    ]
+  },
+  "A138": {
+    "category_key": "lighting",
+    "title_it": "Lampadario a sedici luci in ottone con fusto a balaustro e foderi portalampada in legno laccato beige, gusto anni Cinquanta",
+    "title_en": "Sixteen-Light Brass Chandelier with Baluster Stem and Beige-Lacquered Wood Candle Sleeves, 1950s Taste",
+    "title_fr": "Lustre à seize lumières en laiton à fût en balustre et fausses bougies en bois laqué beige, goût des années 1950",
+    "category_it": "Illuminazione",
+    "category_en": "Lighting",
+    "category_fr": "Luminaires",
+    "dimensions": "",
+    "description_it": "Lampadario a sospensione a sedici luci, di gusto italiano degli anni Cinquanta, con fusto centrale in ottone tornito a balaustro, sormontato da un collarino di foglie e concluso in basso da un piccolo pendente a foglie.\n\nDal corpo centrale si dipartono lunghi bracci sottili in metallo, dal profilo sinuoso, che si incurvano verso il basso e risalgono a sostenere i portalampada, disposti su più ordini. Ogni braccio termina con una coppetta in ottone su cui poggia un alto fodero tronco-conico in legno laccato beige, sormontato da un collarino scuro e da una lampadina sferica a vista.\n\nIl contrasto tra l’ottone lucido del corpo centrale, il tono brunito dei bracci e il beige caldo dei foderi conferisce al lampadario un carattere elegante e slanciato, tipico del gusto decorativo del secondo dopoguerra.\n\nSospeso a una calotta da soffitto in ottone, è adatto a un salotto, a una sala da pranzo o a un ingresso.\n\nLe prime due immagini mostrano il lampadario; la terza e la quarta sono ambientazioni indicative, a solo scopo illustrativo.",
+    "description_en": "A sixteen-light pendant chandelier in the Italian taste of the 1950s, with a central stem in turned brass shaped as a baluster, topped by a collar of leaves and ending below in a small leafy pendant.\n\nFrom the central body spring long, slender metal arms with a sinuous profile, curving downwards and rising again to carry the light fittings, arranged in several tiers. Each arm ends in a brass cup supporting a tall, tapered sleeve in beige-lacquered wood, topped by a dark collar and an exposed spherical bulb.\n\nThe contrast between the polished brass of the central body, the burnished tone of the arms and the warm beige of the sleeves gives the chandelier an elegant, slender character, typical of post-war decorative taste.\n\nHung from a brass ceiling canopy, it suits a living room, a dining room or an entrance hall.\n\nThe first two images show the chandelier; the third and fourth are indicative room settings, for illustration only.",
+    "description_fr": "Lustre à suspension à seize lumières, dans le goût italien des années 1950, à fût central en laiton tourné en forme de balustre, surmonté d’une collerette de feuilles et terminé en bas par un petit pendentif feuillagé.\n\nDu corps central partent de longs bras fins en métal, au profil sinueux, qui s’incurvent vers le bas puis remontent pour porter les douilles, disposées sur plusieurs niveaux. Chaque bras se termine par une bobèche en laiton supportant une haute fausse bougie tronconique en bois laqué beige, surmontée d’un col sombre et d’une ampoule sphérique apparente.\n\nLe contraste entre le laiton poli du corps central, le ton bruni des bras et le beige chaud des fausses bougies confère au lustre un caractère élégant et élancé, typique du goût décoratif de l’après-guerre.\n\nSuspendu à une coupole de plafond en laiton, il convient à un salon, une salle à manger ou une entrée.\n\nLes deux premières images montrent le lustre ; les troisième et quatrième sont des mises en situation indicatives, à titre d’illustration uniquement.",
+    "images": [
+      "assets/images/A138/A138-01.webp",
+      "assets/images/A138/A138-02.webp",
+      "assets/images/A138/A138-03.webp",
+      "assets/images/A138/A138-04.webp"
+    ],
+    "status": "available",
+    "epoch_it": "XX secolo, anni Cinquanta circa",
+    "style_it": "Gusto italiano anni Cinquanta",
+    "material_it": "Ottone, metallo e legno laccato beige",
+    "specs_it": [
+      {
+        "label": "Tipologia",
+        "value": "Lampadario a sospensione a sedici luci"
+      },
+      {
+        "label": "Epoca",
+        "value": "XX secolo, anni Cinquanta circa"
+      },
+      {
+        "label": "Stile",
+        "value": "Gusto italiano anni Cinquanta"
+      },
+      {
+        "label": "Materiale",
+        "value": "Ottone, metallo e legno laccato beige"
+      }
+    ],
+    "epoch_en": "20th century, c. 1950s",
+    "epoch_fr": "XXe siècle, vers 1950",
+    "style_en": "Italian 1950s taste",
+    "style_fr": "Goût italien des années 1950",
+    "material_en": "Brass, metal and beige-lacquered wood",
+    "material_fr": "Laiton, métal et bois laqué beige",
+    "specs_en": [
+      {
+        "label": "Type",
+        "value": "Sixteen-light pendant chandelier"
+      },
+      {
+        "label": "Period",
+        "value": "20th century, c. 1950s"
+      },
+      {
+        "label": "Style",
+        "value": "Italian 1950s taste"
+      },
+      {
+        "label": "Material",
+        "value": "Brass, metal and beige-lacquered wood"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Typologie",
+        "value": "Lustre à suspension à seize lumières"
+      },
+      {
+        "label": "Époque",
+        "value": "XXe siècle, vers 1950"
+      },
+      {
+        "label": "Style",
+        "value": "Goût italien des années 1950"
+      },
+      {
+        "label": "Matériau",
+        "value": "Laiton, métal et bois laqué beige"
+      }
+    ]
+  },
+  "A139": {
+    "category_key": "paintings",
+    "title_it": "Scena di giardino con figure femminili, putti, fiori e frutti, olio su tela",
+    "title_en": "Garden Scene with Female Figures, Putti, Flowers and Fruit, Oil on Canvas",
+    "title_fr": "Scène de jardin avec figures féminines, putti, fleurs et fruits, huile sur toile",
+    "category_it": "Dipinti",
+    "category_en": "Paintings",
+    "category_fr": "Peintures",
+    "dimensions": "",
+    "description_it": "Grande dipinto a olio su tela, di formato orizzontale, raffigurante una scena di giardino popolata di figure, fiori e frutti.\n\nAl centro una giovane donna seduta, avvolta in drappi rossi e gialli, tiene in grembo un piccolo cane bianco. Dietro di lei una seconda figura femminile porta sul capo un cesto colmo di fiori. Due putti animano la composizione, uno dei quali solleva un grappolo d’uva, mentre un vaso ornamentale ricolmo di fiori e frutti, tra cui melagrane, fichi e meloni, arricchisce il primo piano.\n\nL’abbondanza di fiori e frutti e la presenza delle figure femminili richiamano le allegorie della Primavera o di Flora, o più in generale dell’Abbondanza, care alla pittura decorativa italiana tra Sei e Settecento. La tavolozza, dai toni caldi e profondi, è ravvivata dai rossi dei panneggi e dai colori dei fiori.\n\nIn basso a destra il dipinto reca una firma/iscrizione in oro, leggibile in parte come «Jo Aniello de Fer…» con «F.» sottostante. In assenza di documentazione, l’iscrizione è riportata come dato descrittivo e non come attribuzione.\n\nLa tela è presentata senza cornice. Per dimensioni e carattere decorativo è adatta a una sala da pranzo o a un salone di gusto classico.",
+    "description_en": "A large horizontal oil on canvas depicting a garden scene filled with figures, flowers and fruit.\n\nAt the centre a seated young woman, wrapped in red and yellow drapery, holds a small white dog on her lap. Behind her a second female figure carries a basket full of flowers on her head. Two putti enliven the composition, one of them holding up a bunch of grapes, while an ornamental vase overflowing with flowers and fruit, including pomegranates, figs and melons, enriches the foreground.\n\nThe abundance of flowers and fruit and the female figures recall allegories of Spring or Flora, or more generally of Abundance, favoured in Italian decorative painting of the 17th and 18th centuries. The palette, warm and deep, is enlivened by the reds of the drapery and the colours of the flowers.\n\nAt lower right the painting bears a signature/inscription in gold, partly legible as “Jo Aniello de Fer…” with “F.” beneath. In the absence of documentation, the inscription is recorded as a descriptive detail and not as an attribution.\n\nThe canvas is presented unframed. With its size and decorative character it suits a dining room or a classical salon.",
+    "description_fr": "Grand tableau à l’huile sur toile, de format horizontal, représentant une scène de jardin peuplée de figures, de fleurs et de fruits.\n\nAu centre, une jeune femme assise, drapée de rouge et de jaune, tient sur ses genoux un petit chien blanc. Derrière elle, une seconde figure féminine porte sur la tête une corbeille remplie de fleurs. Deux putti animent la composition, dont l’un brandit une grappe de raisin, tandis qu’un vase ornemental débordant de fleurs et de fruits, parmi lesquels grenades, figues et melons, enrichit le premier plan.\n\nL’abondance de fleurs et de fruits et la présence des figures féminines rappellent les allégories du Printemps ou de Flore, ou plus généralement de l’Abondance, chères à la peinture décorative italienne des XVIIe et XVIIIe siècles. La palette, aux tons chauds et profonds, est rehaussée par les rouges des draperies et les couleurs des fleurs.\n\nEn bas à droite, le tableau porte une signature/inscription en or, partiellement lisible comme « Jo Aniello de Fer… », avec « F. » en dessous. En l’absence de documentation, l’inscription est mentionnée comme élément descriptif et non comme attribution.\n\nLa toile est présentée sans cadre. Par ses dimensions et son caractère décoratif, elle convient à une salle à manger ou à un salon de goût classique.",
+    "images": [
+      "assets/images/A139/A139-01.webp",
+      "assets/images/A139/A139-02.webp",
+      "assets/images/A139/A139-03.webp",
+      "assets/images/A139/A139-04.webp"
+    ],
+    "status": "available",
+    "specs_it": [
+      {
+        "label": "Tecnica",
+        "value": "Olio su tela"
+      },
+      {
+        "label": "Soggetto",
+        "value": "Scena di giardino con figure femminili, putti, fiori e frutti"
+      },
+      {
+        "label": "Iscrizione",
+        "value": "Firma/iscrizione in oro in basso a destra, leggibile in parte"
+      },
+      {
+        "label": "Cornice",
+        "value": "Senza cornice"
+      }
+    ],
+    "specs_en": [
+      {
+        "label": "Technique",
+        "value": "Oil on canvas"
+      },
+      {
+        "label": "Subject",
+        "value": "Garden scene with female figures, putti, flowers and fruit"
+      },
+      {
+        "label": "Inscription",
+        "value": "Signature/inscription in gold at lower right, partly legible"
+      },
+      {
+        "label": "Frame",
+        "value": "Unframed"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Technique",
+        "value": "Huile sur toile"
+      },
+      {
+        "label": "Sujet",
+        "value": "Scène de jardin avec figures féminines, putti, fleurs et fruits"
+      },
+      {
+        "label": "Inscription",
+        "value": "Signature/inscription en or en bas à droite, partiellement lisible"
+      },
+      {
+        "label": "Cadre",
+        "value": "Sans cadre"
+      }
+    ]
+  },
+  "A140": {
+    "category_key": "architectural",
+    "title_it": "Coppia di porte interne in legno color noce con vetri incisi e intarsi, gusto neoclassico",
+    "title_en": "Pair of Walnut-Toned Interior Doors with Etched Glass and Marquetry, Neoclassical Taste",
+    "title_fr": "Paire de portes intérieures en bois couleur noyer à verres gravés et marqueterie, goût néoclassique",
+    "category_it": "Elementi architettonici",
+    "category_en": "Architectural elements",
+    "category_fr": "Éléments architecturaux",
+    "dimensions": "",
+    "description_it": "Coppia di porte interne a un’anta, in legno color noce, di gusto neoclassico e Luigi XVI, frutto di una pregevole falegnameria decorativa della fine del XX secolo.\n\nOgni anta è divisa in due pannelli. Quello superiore è in vetro trasparente, con una fitta decorazione sabbiata o incisa a girali vegetali che si sviluppa simmetricamente intorno a un medaglione circolare centrale. Quello inferiore è intarsiato con una rosetta circolare e motivi angolari in legno più chiaro. Modanature dorate a perline e intagliate profilano i pannelli e le ante.\n\nLe maniglie a leva sono dorate, con placca decorativa.\n\nLe porte sono fotografate installate nel loro ambiente. Le prime due immagini sono fotografie reali; la terza è un’immagine indicativa, a solo scopo illustrativo.\n\nLa coppia si presta a un ingresso, a un salone o a un progetto di interior design di gusto classico. Si abbina alla porta singola A141, della stessa famiglia decorativa.",
+    "description_en": "A pair of single-leaf interior doors in walnut-toned wood, in the neoclassical and Louis XVI taste, the work of fine decorative joinery of the late 20th century.\n\nEach leaf is divided into two panels. The upper panel is clear glass with dense sandblasted or etched decoration of scrolling foliage (rinceaux), arranged symmetrically around a central circular medallion. The lower panel is inlaid with a circular rosette and corner motifs in lighter wood. Gilt beaded and carved mouldings outline the panels and the leaves.\n\nThe lever handles are gilt, with decorative backplates.\n\nThe doors are photographed installed in their setting. The first two images are real photographs; the third is an illustrative image, for illustration only.\n\nThe pair suits an entrance hall, a salon or a classical interior design project. It matches the single door A141, from the same decorative family.",
+    "description_fr": "Paire de portes intérieures à un vantail, en bois couleur noyer, de goût néoclassique et Louis XVI, fruit d’une menuiserie décorative soignée de la fin du XXe siècle.\n\nChaque vantail est divisé en deux panneaux. Le panneau supérieur est en verre transparent, orné d’un dense décor sablé ou gravé de rinceaux végétaux disposés symétriquement autour d’un médaillon circulaire central. Le panneau inférieur est marqueté d’une rosace circulaire et de motifs d’angle en bois plus clair. Des moulures dorées à perles et sculptées encadrent les panneaux et les vantaux.\n\nLes poignées à béquille sont dorées, avec plaques décoratives.\n\nLes portes sont photographiées installées dans leur environnement. Les deux premières images sont des photographies réelles ; la troisième est une image indicative, à titre d’illustration uniquement.\n\nLa paire convient à une entrée, à un salon ou à un projet d’architecture intérieure de goût classique. Elle s’accorde avec la porte simple A141, de la même famille décorative.",
+    "images": [
+      "assets/images/A140/A140-01.webp",
+      "assets/images/A140/A140-02.webp",
+      "assets/images/A140/A140-03.webp"
+    ],
+    "status": "available",
+    "epoch_it": "Fine XX secolo",
+    "style_it": "Neoclassico / gusto Luigi XVI",
+    "material_it": "Legno color noce, legno intarsiato, vetro inciso, metallo dorato",
+    "specs_it": [
+      {
+        "label": "Tipologia",
+        "value": "Coppia di porte interne a un’anta"
+      },
+      {
+        "label": "Epoca",
+        "value": "Fine XX secolo"
+      },
+      {
+        "label": "Stile",
+        "value": "Neoclassico / gusto Luigi XVI"
+      },
+      {
+        "label": "Materiale",
+        "value": "Legno color noce, legno intarsiato, vetro inciso, metallo dorato"
+      },
+      {
+        "label": "Decorazione",
+        "value": "Vetri con girali incisi e medaglione centrale; pannelli inferiori intarsiati a rosetta; modanature dorate"
+      },
+      {
+        "label": "Abbinamento",
+        "value": "Porta singola A141"
+      }
+    ],
+    "epoch_en": "Late 20th century",
+    "epoch_fr": "Fin du XXe siècle",
+    "style_en": "Neoclassical / Louis XVI taste",
+    "style_fr": "Néoclassique / goût Louis XVI",
+    "material_en": "Walnut-toned wood, marquetry, etched glass, gilt metal",
+    "material_fr": "Bois couleur noyer, marqueterie, verre gravé, métal doré",
+    "specs_en": [
+      {
+        "label": "Type",
+        "value": "Pair of single-leaf interior doors"
+      },
+      {
+        "label": "Period",
+        "value": "Late 20th century"
+      },
+      {
+        "label": "Style",
+        "value": "Neoclassical / Louis XVI taste"
+      },
+      {
+        "label": "Material",
+        "value": "Walnut-toned wood, marquetry, etched glass, gilt metal"
+      },
+      {
+        "label": "Decoration",
+        "value": "Glass with etched rinceaux and central medallion; lower panels inlaid with a rosette; gilt mouldings"
+      },
+      {
+        "label": "Pairs with",
+        "value": "Single door A141"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Typologie",
+        "value": "Paire de portes intérieures à un vantail"
+      },
+      {
+        "label": "Époque",
+        "value": "Fin du XXe siècle"
+      },
+      {
+        "label": "Style",
+        "value": "Néoclassique / goût Louis XVI"
+      },
+      {
+        "label": "Matériau",
+        "value": "Bois couleur noyer, marqueterie, verre gravé, métal doré"
+      },
+      {
+        "label": "Décor",
+        "value": "Verres à rinceaux gravés et médaillon central ; panneaux inférieurs marquetés à rosace ; moulures dorées"
+      },
+      {
+        "label": "S’associe à",
+        "value": "Porte simple A141"
+      }
+    ]
+  },
+  "A141": {
+    "category_key": "architectural",
+    "title_it": "Porta interna in legno color noce con vetro inciso, gusto neoclassico",
+    "title_en": "Walnut-Toned Interior Door with Etched Glass, Neoclassical Taste",
+    "title_fr": "Porte intérieure en bois couleur noyer à verre gravé, goût néoclassique",
+    "category_it": "Elementi architettonici",
+    "category_en": "Architectural elements",
+    "category_fr": "Éléments architecturaux",
+    "dimensions": "",
+    "description_it": "Porta interna a un’anta, in legno color noce, di gusto neoclassico e Luigi XVI, frutto di una pregevole falegnameria decorativa della fine del XX secolo.\n\nIl pannello superiore è in vetro con una fitta decorazione sabbiata o incisa a girali vegetali, disposta simmetricamente intorno a un medaglione circolare centrale, visibile su entrambe le facce. Il pannello inferiore è diverso sui due lati: su una faccia è intarsiato con una rosetta circolare e motivi angolari in legno più chiaro; sull’altra, in legno più chiaro, è riquadrato da una modanatura. Modanature dorate a perline profilano il pannello vetrato e i pannelli inferiori.\n\nLa maniglia a leva è dorata, con placca decorativa.\n\nLa porta è fotografata installata nel suo ambiente: la prima immagine mostra il lato con la rosetta intarsiata, la seconda il lato opposto.\n\nSi abbina alla coppia di porte A140, della stessa famiglia decorativa, e può essere impiegata da sola in un passaggio interno o in un progetto di interior design di gusto classico.",
+    "description_en": "A single-leaf interior door in walnut-toned wood, in the neoclassical and Louis XVI taste, the work of fine decorative joinery of the late 20th century.\n\nThe upper panel is glass with dense sandblasted or etched decoration of scrolling foliage (rinceaux), arranged symmetrically around a central circular medallion, visible on both faces. The lower panel differs on the two sides: one face is inlaid with a circular rosette and corner motifs in lighter wood; the other, in lighter wood, is framed by a moulding. Gilt beaded mouldings border the glazed panel and the lower panels.\n\nThe lever handle is gilt, with a decorative backplate.\n\nThe door is photographed installed in its setting: the first image shows the side with the inlaid rosette, the second the opposite side.\n\nIt matches the pair of doors A140, from the same decorative family, and can be used on its own in an interior doorway or in a classical interior design project.",
+    "description_fr": "Porte intérieure à un vantail, en bois couleur noyer, de goût néoclassique et Louis XVI, fruit d’une menuiserie décorative soignée de la fin du XXe siècle.\n\nLe panneau supérieur est en verre, orné d’un dense décor sablé ou gravé de rinceaux végétaux disposés symétriquement autour d’un médaillon circulaire central, visible sur les deux faces. Le panneau inférieur diffère d’un côté à l’autre : une face est marquetée d’une rosace circulaire et de motifs d’angle en bois plus clair ; l’autre, en bois plus clair, est encadrée d’une moulure. Des moulures dorées à perles bordent le panneau vitré et les panneaux inférieurs.\n\nLa poignée à béquille est dorée, avec plaque décorative.\n\nLa porte est photographiée installée dans son environnement : la première image montre la face à la rosace marquetée, la seconde la face opposée.\n\nElle s’accorde avec la paire de portes A140, de la même famille décorative, et peut être utilisée seule dans un passage intérieur ou dans un projet d’architecture intérieure de goût classique.",
+    "images": [
+      "assets/images/A141/A141-01.webp",
+      "assets/images/A141/A141-02.webp"
+    ],
+    "status": "available",
+    "epoch_it": "Fine XX secolo",
+    "style_it": "Neoclassico / gusto Luigi XVI",
+    "material_it": "Legno color noce, legno intarsiato, vetro inciso, metallo dorato",
+    "specs_it": [
+      {
+        "label": "Tipologia",
+        "value": "Porta interna a un’anta"
+      },
+      {
+        "label": "Epoca",
+        "value": "Fine XX secolo"
+      },
+      {
+        "label": "Stile",
+        "value": "Neoclassico / gusto Luigi XVI"
+      },
+      {
+        "label": "Materiale",
+        "value": "Legno color noce, legno intarsiato, vetro inciso, metallo dorato"
+      },
+      {
+        "label": "Decorazione",
+        "value": "Vetro con girali incisi e medaglione centrale; pannello inferiore diverso sui due lati (rosetta intarsiata / pannello riquadrato); modanature dorate"
+      },
+      {
+        "label": "Abbinamento",
+        "value": "Coppia di porte A140"
+      }
+    ],
+    "epoch_en": "Late 20th century",
+    "epoch_fr": "Fin du XXe siècle",
+    "style_en": "Neoclassical / Louis XVI taste",
+    "style_fr": "Néoclassique / goût Louis XVI",
+    "material_en": "Walnut-toned wood, marquetry, etched glass, gilt metal",
+    "material_fr": "Bois couleur noyer, marqueterie, verre gravé, métal doré",
+    "specs_en": [
+      {
+        "label": "Type",
+        "value": "Single-leaf interior door"
+      },
+      {
+        "label": "Period",
+        "value": "Late 20th century"
+      },
+      {
+        "label": "Style",
+        "value": "Neoclassical / Louis XVI taste"
+      },
+      {
+        "label": "Material",
+        "value": "Walnut-toned wood, marquetry, etched glass, gilt metal"
+      },
+      {
+        "label": "Decoration",
+        "value": "Glass with etched rinceaux and central medallion; lower panel different on each side (inlaid rosette / framed panel); gilt mouldings"
+      },
+      {
+        "label": "Pairs with",
+        "value": "Pair of doors A140"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Typologie",
+        "value": "Porte intérieure à un vantail"
+      },
+      {
+        "label": "Époque",
+        "value": "Fin du XXe siècle"
+      },
+      {
+        "label": "Style",
+        "value": "Néoclassique / goût Louis XVI"
+      },
+      {
+        "label": "Matériau",
+        "value": "Bois couleur noyer, marqueterie, verre gravé, métal doré"
+      },
+      {
+        "label": "Décor",
+        "value": "Verre à rinceaux gravés et médaillon central ; panneau inférieur différent sur chaque face (rosace marquetée / panneau encadré) ; moulures dorées"
+      },
+      {
+        "label": "S’associe à",
+        "value": "Paire de portes A140"
+      }
+    ]
   }
 }
