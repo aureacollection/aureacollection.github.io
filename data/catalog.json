@@ -12256,5 +12256,422 @@
         "value": "Paire de portes A140"
       }
     ]
+  },
+  "A142": {
+    "category_key": "furniture",
+    "title_it": "Cassettone mosso a due cassetti in stile Luigi XV, lastronato e filettato, con maniglie a conchiglia",
+    "title_en": "Two-Drawer Serpentine Commode in Louis XV Style, Veneered and Banded, with Shell Handles",
+    "title_fr": "Commode galbée à deux tiroirs de style Louis XV, plaquée et filetée, à poignées en coquille",
+    "category_it": "Mobili",
+    "category_en": "Furniture",
+    "category_fr": "Mobilier",
+    "dimensions": "",
+    "description_it": "Cassettone a due cassetti dalla linea mossa, con fronte sagomato e fianchi leggermente bombati, in stile Luigi XV. Il mobile è interamente lastronato con legni dalle venature calde e profonde, disposti a riserve sul fronte, sui fianchi e sul piano, entro ampie fasce a contrasto in legno più chiaro e sottili filettature.\n\nIl piano sagomato riprende l’andamento del fronte, con bordo modanato e una larga cornice a lastronatura raggiata lungo il profilo. I due cassetti, separati da una fascia sporgente, sono guarniti da maniglie in metallo dorato a forma di conchiglia stilizzata. La fascia inferiore è centinata e il mobile poggia su quattro gambe arcuate terminanti in piedi a ricciolo.\n\nLe proporzioni contenute e la linea movimentata richiamano i cassettoni veneti e lombardi del Settecento, qui reinterpretati con un’esecuzione accurata. È adatto a un soggiorno, a un ingresso o a una camera da letto.\n\nUn mobile di bella presenza decorativa.",
+    "description_en": "A two-drawer commode with a serpentine outline, shaped front and gently bombé sides, in Louis XV style. It is veneered throughout in warm, deeply figured woods laid in panels on the front, sides and top, framed by broad contrasting crossbands in a paler wood and fine stringing.\n\nThe shaped top follows the line of the front, with a moulded edge and a wide border of radiating veneer along its profile. The two drawers, divided by a projecting band, are fitted with gilt-metal handles in the form of a stylised shell. The apron is arched and the commode stands on four cabriole legs ending in scroll feet.\n\nIts compact proportions and lively outline recall eighteenth-century Venetian and Lombard commodes, here reinterpreted with careful workmanship. It suits a living room, an entrance hall or a bedroom.\n\nA piece of fine decorative presence.",
+    "description_fr": "Commode à deux tiroirs au contour mouvementé, à façade galbée et côtés légèrement bombés, de style Louis XV. Elle est entièrement plaquée de bois aux veinages chauds et profonds, disposés en réserves sur la façade, les côtés et le plateau, dans de larges encadrements contrastants en bois plus clair soulignés de fins filets.\n\nLe plateau chantourné suit le mouvement de la façade, avec un bord mouluré et une large bordure de placage rayonnant le long du profil. Les deux tiroirs, séparés par une traverse saillante, sont garnis de poignées en métal doré en forme de coquille stylisée. La ceinture est chantournée et la commode repose sur quatre pieds cambrés terminés en volutes.\n\nSes proportions mesurées et sa ligne mouvementée évoquent les commodes vénitiennes et lombardes du XVIIIe siècle, ici réinterprétées avec un travail soigné. Elle trouve sa place dans un salon, une entrée ou une chambre.\n\nUn meuble d’une belle présence décorative.",
+    "images": [
+      "assets/images/A142/A142-01.webp",
+      "assets/images/A142/A142-02.webp",
+      "assets/images/A142/A142-03.webp",
+      "assets/images/A142/A142-04.webp",
+      "assets/images/A142/A142-05.webp",
+      "assets/images/A142/A142-06.webp",
+      "assets/images/A142/A142-07.webp",
+      "assets/images/A142/A142-08.webp"
+    ],
+    "status": "available",
+    "style_it": "Luigi XV, di gusto veneto-lombardo",
+    "material_it": "Legno lastronato e filettato, maniglie in metallo dorato",
+    "specs_it": [
+      {
+        "label": "Tipologia",
+        "value": "Cassettone (comò) a due cassetti"
+      },
+      {
+        "label": "Stile",
+        "value": "Luigi XV, di gusto veneto-lombardo"
+      },
+      {
+        "label": "Materiale",
+        "value": "Legno lastronato e filettato, maniglie in metallo dorato"
+      },
+      {
+        "label": "Decorazione",
+        "value": "Riserve di lastronatura entro fasce a contrasto; piano con bordura a lastronatura raggiata; maniglie a conchiglia; gambe arcuate con piedi a ricciolo"
+      }
+    ],
+    "style_en": "Louis XV, Venetian-Lombard taste",
+    "style_fr": "Louis XV, goût vénéto-lombard",
+    "material_en": "Veneered and banded wood, gilt-metal handles",
+    "material_fr": "Bois plaqué et fileté, poignées en métal doré",
+    "specs_en": [
+      {
+        "label": "Type",
+        "value": "Two-drawer commode"
+      },
+      {
+        "label": "Style",
+        "value": "Louis XV, Venetian-Lombard taste"
+      },
+      {
+        "label": "Material",
+        "value": "Veneered and banded wood, gilt-metal handles"
+      },
+      {
+        "label": "Decoration",
+        "value": "Veneered panels within contrasting crossbanding; top with radiating veneer border; shell handles; cabriole legs with scroll feet"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Typologie",
+        "value": "Commode à deux tiroirs"
+      },
+      {
+        "label": "Style",
+        "value": "Louis XV, goût vénéto-lombard"
+      },
+      {
+        "label": "Matériau",
+        "value": "Bois plaqué et fileté, poignées en métal doré"
+      },
+      {
+        "label": "Décor",
+        "value": "Réserves de placage dans des encadrements contrastants ; plateau à bordure de placage rayonnant ; poignées en coquille ; pieds cambrés terminés en volutes"
+      }
+    ]
+  },
+  "A143": {
+    "category_key": "furniture",
+    "title_it": "Coppia di cassettoni bombati a tre cassetti in stile Luigi XV, di gusto veneto",
+    "title_en": "Pair of Bombé Three-Drawer Commodes in Louis XV Style, Venetian Taste",
+    "title_fr": "Paire de commodes galbées à trois tiroirs de style Louis XV, goût vénitien",
+    "category_it": "Mobili",
+    "category_en": "Furniture",
+    "category_fr": "Mobilier",
+    "dimensions": "",
+    "description_it": "Coppia di cassettoni a tre cassetti con fronte e fianchi fortemente bombati, secondo la linea mossa e panciuta del barocchetto veneto in stile Luigi XV. I due mobili, in tutto simili, sono lastronati con un legno dalle venature marcate, verosimilmente noce, dai caldi toni miele e bruni.\n\nIl piano sagomato, con bordo modanato aggettante, segue il movimento del fronte. I tre cassetti, ampi e curvi, sono guarniti da maniglie in metallo scuro a volute e foglie d’acanto e da bocchette per le serrature. La fascia inferiore sagomata si raccorda a quattro gambe arcuate con piedi a ricciolo.\n\nLa forma bombata, accentuata sia sul fronte sia sui fianchi, e le superfici dalla venatura vivace conferiscono alla coppia una forte presenza decorativa. Disposti simmetricamente, ad esempio ai lati di un camino o di una porta, i due cassettoni valorizzano un salotto o una sala di rappresentanza.\n\nUna coppia di grande effetto scenografico.",
+    "description_en": "A pair of three-drawer commodes with strongly bombé fronts and sides, following the swelling, curving line of Venetian late-Baroque furniture in Louis XV style. The two pieces, alike in every respect, are veneered in a boldly figured wood, probably walnut, in warm honey and brown tones.\n\nThe shaped top, with a projecting moulded edge, follows the movement of the front. The three broad, curved drawers are fitted with dark-metal handles of scrolls and acanthus leaves and with keyhole escutcheons. The shaped apron flows into four cabriole legs with scroll feet.\n\nThe bombé form, pronounced on both the front and the sides, and the lively figure of the veneer give the pair a strong decorative presence. Placed symmetrically, for example on either side of a fireplace or a doorway, the two commodes enhance a living room or a reception room.\n\nA pair of great scenic effect.",
+    "description_fr": "Paire de commodes à trois tiroirs à façade et côtés fortement galbés, selon la ligne mouvementée et ventrue du baroque tardif vénitien de style Louis XV. Les deux meubles, en tous points semblables, sont plaqués d’un bois au veinage marqué, vraisemblablement du noyer, aux chaudes nuances miel et brunes.\n\nLe plateau chantourné, au bord mouluré saillant, suit le mouvement de la façade. Les trois larges tiroirs galbés sont garnis de poignées en métal sombre à volutes et feuilles d’acanthe et d’entrées de serrure. La ceinture chantournée se prolonge en quatre pieds cambrés terminés en volutes.\n\nLa forme galbée, accentuée en façade comme sur les côtés, et le veinage vif des surfaces donnent à la paire une forte présence décorative. Disposées symétriquement, par exemple de part et d’autre d’une cheminée ou d’une porte, les deux commodes mettent en valeur un salon ou une pièce de réception.\n\nUne paire d’un grand effet scénographique.",
+    "images": [
+      "assets/images/A143/A143-01.webp",
+      "assets/images/A143/A143-02.webp",
+      "assets/images/A143/A143-03.webp",
+      "assets/images/A143/A143-04.webp",
+      "assets/images/A143/A143-05.webp",
+      "assets/images/A143/A143-06.webp",
+      "assets/images/A143/A143-07.webp",
+      "assets/images/A143/A143-08.webp"
+    ],
+    "status": "available",
+    "style_it": "Luigi XV, di gusto barocchetto veneto",
+    "material_it": "Legno lastronato, verosimilmente noce; maniglie e bocchette in metallo scuro",
+    "specs_it": [
+      {
+        "label": "Tipologia",
+        "value": "Coppia di cassettoni (comò) a tre cassetti"
+      },
+      {
+        "label": "Stile",
+        "value": "Luigi XV, di gusto barocchetto veneto"
+      },
+      {
+        "label": "Materiale",
+        "value": "Legno lastronato, verosimilmente noce; maniglie e bocchette in metallo scuro"
+      },
+      {
+        "label": "Decorazione",
+        "value": "Fronte e fianchi bombati; maniglie a volute d’acanto; gambe arcuate con piedi a ricciolo"
+      }
+    ],
+    "style_en": "Louis XV, Venetian late-Baroque taste",
+    "style_fr": "Louis XV, goût baroque tardif vénitien",
+    "material_en": "Veneered wood, probably walnut; dark-metal handles and escutcheons",
+    "material_fr": "Bois plaqué, vraisemblablement du noyer ; poignées et entrées de serrure en métal sombre",
+    "specs_en": [
+      {
+        "label": "Type",
+        "value": "Pair of three-drawer commodes"
+      },
+      {
+        "label": "Style",
+        "value": "Louis XV, Venetian late-Baroque taste"
+      },
+      {
+        "label": "Material",
+        "value": "Veneered wood, probably walnut; dark-metal handles and escutcheons"
+      },
+      {
+        "label": "Decoration",
+        "value": "Bombé front and sides; acanthus-scroll handles; cabriole legs with scroll feet"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Typologie",
+        "value": "Paire de commodes à trois tiroirs"
+      },
+      {
+        "label": "Style",
+        "value": "Louis XV, goût baroque tardif vénitien"
+      },
+      {
+        "label": "Matériau",
+        "value": "Bois plaqué, vraisemblablement du noyer ; poignées et entrées de serrure en métal sombre"
+      },
+      {
+        "label": "Décor",
+        "value": "Façade et côtés galbés ; poignées à volutes d’acanthe ; pieds cambrés terminés en volutes"
+      }
+    ]
+  },
+  "A144": {
+    "category_key": "mirrors",
+    "title_it": "Coppia di specchiere in legno intagliato e dorato con specchi incisi, di gusto rococò veneziano",
+    "title_en": "Pair of Carved Giltwood Mirrors with Engraved Plates, Venetian Rococo Taste",
+    "title_fr": "Paire de miroirs en bois sculpté et doré à glaces gravées, goût rocaille vénitien",
+    "category_it": "Specchi",
+    "category_en": "Mirrors",
+    "category_fr": "Miroirs",
+    "dimensions": "",
+    "description_it": "Coppia di specchiere da parete di formato verticale, con cornici in legno intagliato e dorato dal profilo mosso e centinato, secondo il gusto rococò veneziano. Le cornici sono animate da volute, foglie e motivi a rocaille che si sviluppano lungo i montanti e si raccolgono in alto in una cimasa traforata.\n\nLe cimase, intagliate a volute e cartigli, sono completate da piccoli pinnacoli; in basso un fastigio sagomato termina con una rosetta. Gli specchi, dal tono argenteo e velato, sono decorati da incisioni a girali e volute che ne seguono il profilo, con un motivo a giglio stilizzato nella parte alta e piccole rosette sfaccettate.\n\nLa doratura calda e il disegno elegante delle incisioni rendono la coppia particolarmente adatta a un ingresso, a un corridoio o ai lati di una porta, dove la simmetria delle due specchiere trova la sua collocazione più naturale.\n\nUna coppia di grande fascino decorativo.",
+    "description_en": "A pair of upright wall mirrors in carved and gilded wood frames with a shaped, arched outline, in the Venetian Rococo taste. The frames are enlivened by scrolls, leaves and rocaille motifs running along the sides and gathering at the top into a pierced crest.\n\nThe crests, carved with scrolls and cartouches, are completed by small finials; below, a shaped apron ends in a rosette. The mirror plates, with their soft silvery tone, are engraved with rinceaux and scrolls following the outline, with a stylised lily motif at the top and small faceted rosettes.\n\nThe warm gilding and the elegant engraved design make the pair especially suited to an entrance hall, a corridor or either side of a doorway, where the symmetry of the two mirrors finds its most natural setting.\n\nA pair of great decorative charm.",
+    "description_fr": "Paire de miroirs muraux de format vertical, à cadres en bois sculpté et doré au contour mouvementé et cintré, dans le goût rocaille vénitien. Les cadres sont animés de volutes, de feuillages et de motifs rocaille qui courent le long des montants et se rassemblent en partie haute en un fronton ajouré.\n\nLes frontons, sculptés de volutes et de cartouches, sont complétés par de petits pinacles ; en partie basse, un culot chantourné se termine par une rosace. Les glaces, au ton argenté et voilé, sont gravées de rinceaux et de volutes qui en suivent le contour, avec un motif de lys stylisé en partie haute et de petites rosaces à facettes.\n\nLa dorure chaude et le dessin élégant des gravures destinent particulièrement la paire à une entrée, à un couloir ou à l’encadrement d’une porte, où la symétrie des deux miroirs trouve sa place la plus naturelle.\n\nUne paire d’un grand charme décoratif.",
+    "images": [
+      "assets/images/A144/A144-01.webp",
+      "assets/images/A144/A144-02.webp",
+      "assets/images/A144/A144-03.webp",
+      "assets/images/A144/A144-04.webp",
+      "assets/images/A144/A144-05.webp",
+      "assets/images/A144/A144-06.webp",
+      "assets/images/A144/A144-07.webp",
+      "assets/images/A144/A144-08.webp"
+    ],
+    "status": "available",
+    "style_it": "Rococò veneziano (Luigi XV)",
+    "material_it": "Legno intagliato e dorato, specchi incisi",
+    "specs_it": [
+      {
+        "label": "Tipologia",
+        "value": "Coppia di specchiere da parete"
+      },
+      {
+        "label": "Stile",
+        "value": "Rococò veneziano (Luigi XV)"
+      },
+      {
+        "label": "Materiale",
+        "value": "Legno intagliato e dorato, specchi incisi"
+      },
+      {
+        "label": "Decorazione",
+        "value": "Cimase traforate a volute e cartigli con pinnacoli; rocaille e fogliami; specchi incisi a girali con motivo a giglio"
+      }
+    ],
+    "style_en": "Venetian Rococo (Louis XV)",
+    "style_fr": "Rocaille vénitien (Louis XV)",
+    "material_en": "Carved and gilded wood, engraved mirror plates",
+    "material_fr": "Bois sculpté et doré, glaces gravées",
+    "specs_en": [
+      {
+        "label": "Type",
+        "value": "Pair of wall mirrors"
+      },
+      {
+        "label": "Style",
+        "value": "Venetian Rococo (Louis XV)"
+      },
+      {
+        "label": "Material",
+        "value": "Carved and gilded wood, engraved mirror plates"
+      },
+      {
+        "label": "Decoration",
+        "value": "Pierced crests with scrolls, cartouches and finials; rocaille and foliage; plates engraved with rinceaux and a lily motif"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Typologie",
+        "value": "Paire de miroirs muraux"
+      },
+      {
+        "label": "Style",
+        "value": "Rocaille vénitien (Louis XV)"
+      },
+      {
+        "label": "Matériau",
+        "value": "Bois sculpté et doré, glaces gravées"
+      },
+      {
+        "label": "Décor",
+        "value": "Frontons ajourés à volutes, cartouches et pinacles ; rocailles et feuillages ; glaces gravées de rinceaux et d’un motif de lys"
+      }
+    ]
+  },
+  "A145": {
+    "category_key": "furniture",
+    "title_it": "Tavolino di gusto Napoleone III in stile Luigi XV, intarsiato e con applicazioni in bronzo",
+    "title_en": "Napoleon III-Style Side Table in Louis XV Taste, with Marquetry and Bronze Mounts",
+    "title_fr": "Table d’appoint de goût Napoléon III de style Louis XV, marquetée et ornée de bronzes",
+    "category_it": "Mobili",
+    "category_en": "Furniture",
+    "category_fr": "Mobilier",
+    "dimensions": "",
+    "description_it": "Tavolino di gusto Napoleone III, in stile Luigi XV, con piano sagomato dal profilo mosso e quattro gambe arcuate e slanciate. Il piano è lastronato con un legno dalla venatura fiammata e marezzata, verosimilmente radica di noce, ed è decorato da intarsi a nastri intrecciati che disegnano motivi geometrici agli angoli e al centro dei lati.\n\nIl bordo del piano è profilato da una cornice in bronzo a motivi vegetali. Le fasce, centinate, sono interamente decorate da una fitta marqueterie a losanghe con piccoli fiori quadrilobati in legni chiari. Sulle ginocchia delle gambe sono applicati bronzi sagomati a volute e foglie, secondo l’uso del mobile francese del Secondo Impero.\n\nLe dimensioni contenute ne fanno un elegante complemento per un salotto, un ingresso o una camera, accanto a una poltrona o tra due finestre.\n\nUn piccolo mobile raffinato e di bella fattura.",
+    "description_en": "A side table in the Napoleon III manner, in Louis XV style, with a shaped serpentine top and four slender cabriole legs. The top is veneered in a flame-figured, mottled wood, probably burr walnut, and inlaid with interlacing strapwork forming geometric motifs at the corners and at the centre of each side.\n\nThe edge of the top is framed by a bronze moulding with foliate motifs. The arched aprons are entirely decorated with dense lozenge marquetry set with small quatrefoil flowers in pale woods. Shaped bronze mounts with scrolls and leaves are applied to the knees, in the manner of French Second Empire furniture.\n\nIts modest size makes it an elegant accent for a living room, an entrance hall or a bedroom, beside an armchair or between two windows.\n\nA small, refined piece of fine workmanship.",
+    "description_fr": "Table d’appoint de goût Napoléon III, de style Louis XV, au plateau chantourné et aux quatre pieds cambrés et élancés. Le plateau est plaqué d’un bois au veinage flammé et moiré, vraisemblablement de la ronce de noyer, et marqueté d’entrelacs de rubans dessinant des motifs géométriques aux angles et au centre des côtés.\n\nLe bord du plateau est souligné d’une moulure en bronze à motifs végétaux. Les ceintures chantournées sont entièrement ornées d’une marqueterie serrée de losanges semés de petites fleurs quadrilobées en bois clair. Des bronzes chantournés à volutes et feuillages ornent les genoux des pieds, selon l’usage du mobilier français du Second Empire.\n\nSes dimensions réduites en font un complément élégant pour un salon, une entrée ou une chambre, près d’un fauteuil ou entre deux fenêtres.\n\nUn petit meuble raffiné et d’une belle facture.",
+    "images": [
+      "assets/images/A145/A145-01.webp",
+      "assets/images/A145/A145-02.webp",
+      "assets/images/A145/A145-03.webp",
+      "assets/images/A145/A145-04.webp",
+      "assets/images/A145/A145-05.webp",
+      "assets/images/A145/A145-06.webp"
+    ],
+    "status": "available",
+    "style_it": "Gusto Napoleone III, in stile Luigi XV",
+    "material_it": "Legno lastronato e intarsiato, verosimilmente radica di noce; applicazioni in bronzo",
+    "specs_it": [
+      {
+        "label": "Tipologia",
+        "value": "Tavolino da salotto"
+      },
+      {
+        "label": "Stile",
+        "value": "Gusto Napoleone III, in stile Luigi XV"
+      },
+      {
+        "label": "Materiale",
+        "value": "Legno lastronato e intarsiato, verosimilmente radica di noce; applicazioni in bronzo"
+      },
+      {
+        "label": "Decorazione",
+        "value": "Piano con intarsi a nastri intrecciati e cornice in bronzo; fasce a marqueterie a losanghe fiorite; bronzi alle ginocchia"
+      }
+    ],
+    "style_en": "Napoleon III manner, Louis XV style",
+    "style_fr": "Goût Napoléon III, style Louis XV",
+    "material_en": "Veneered and inlaid wood, probably burr walnut; bronze mounts",
+    "material_fr": "Bois plaqué et marqueté, vraisemblablement ronce de noyer ; bronzes",
+    "specs_en": [
+      {
+        "label": "Type",
+        "value": "Side table"
+      },
+      {
+        "label": "Style",
+        "value": "Napoleon III manner, Louis XV style"
+      },
+      {
+        "label": "Material",
+        "value": "Veneered and inlaid wood, probably burr walnut; bronze mounts"
+      },
+      {
+        "label": "Decoration",
+        "value": "Top inlaid with interlacing strapwork and framed in bronze; aprons with floral lozenge marquetry; bronze knee mounts"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Typologie",
+        "value": "Table d’appoint"
+      },
+      {
+        "label": "Style",
+        "value": "Goût Napoléon III, style Louis XV"
+      },
+      {
+        "label": "Matériau",
+        "value": "Bois plaqué et marqueté, vraisemblablement ronce de noyer ; bronzes"
+      },
+      {
+        "label": "Décor",
+        "value": "Plateau marqueté d’entrelacs et bordé de bronze ; ceintures à marqueterie de losanges fleuris ; bronzes aux genoux"
+      }
+    ]
+  },
+  "A146": {
+    "category_key": "lighting",
+    "title_it": "Coppia di applique a tre luci in metallo fuso patinato con lumeggiature dorate, di gusto neogotico",
+    "title_en": "Pair of Three-Light Wall Sconces in Patinated Cast Metal with Gilt Highlights, Gothic Revival Taste",
+    "title_fr": "Paire d’appliques à trois lumières en métal fondu patiné rehaussé de dorure, goût néogothique",
+    "category_it": "Illuminazione",
+    "category_en": "Lighting",
+    "category_fr": "Luminaires",
+    "dimensions": "",
+    "description_it": "Coppia di applique da parete a tre luci, in metallo fuso dalla patina scura con lumeggiature dorate. Il disegno, ricco e architettonico, unisce motivi neogotici e neorinascimentali: la placca a muro, allungata e traforata, è coronata da archetti trilobati e decorata da fogliami e da un medaglione centrale.\n\nDal fusto centrale, che sostiene la luce più alta, si dipartono due bracci a voluta ornati da foglie d’acanto, che reggono coppe baccellate con portalampada a forma di candela. Le luci sono completate da paralumi in tessuto scuro, che diffondono una luce calda e raccolta.\n\nDi forte carattere decorativo, la coppia è adatta a un ingresso, a un corridoio o a una sala da pranzo, ai lati di un dipinto o di una console.\n\nUna coppia di applique di grande effetto.",
+    "description_en": "A pair of three-light wall sconces in dark-patinated cast metal with gilt highlights. The rich, architectural design combines Gothic Revival and Renaissance Revival motifs: the elongated, pierced backplate is crowned by small trefoil arches and decorated with foliage and a central medallion.\n\nFrom the central stem, which carries the highest light, two scrolling arms dressed with acanthus leaves support gadrooned cups with candle-style lamp holders. The lights are finished with dark fabric shades that give a warm, intimate glow.\n\nWith their strong decorative character, the pair suits an entrance hall, a corridor or a dining room, on either side of a painting or a console.\n\nA pair of sconces of great effect.",
+    "description_fr": "Paire d’appliques murales à trois lumières en métal fondu à patine sombre rehaussé de dorure. Le dessin, riche et architectural, associe des motifs néogothiques et néo-Renaissance : la platine murale, allongée et ajourée, est couronnée de petites arcatures trilobées et ornée de feuillages et d’un médaillon central.\n\nDu fût central, qui porte la lumière la plus haute, partent deux bras en volute ornés de feuilles d’acanthe, qui soutiennent des coupelles godronnées à douilles en forme de bougie. Les lumières sont complétées par des abat-jour en tissu sombre qui diffusent une lumière chaude et feutrée.\n\nD’un fort caractère décoratif, la paire convient à une entrée, à un couloir ou à une salle à manger, de part et d’autre d’un tableau ou d’une console.\n\nUne paire d’appliques d’un grand effet.",
+    "images": [
+      "assets/images/A146/A146-01.webp",
+      "assets/images/A146/A146-02.webp",
+      "assets/images/A146/A146-03.webp",
+      "assets/images/A146/A146-04.webp",
+      "assets/images/A146/A146-05.webp",
+      "assets/images/A146/A146-06.webp",
+      "assets/images/A146/A146-07.webp"
+    ],
+    "status": "available",
+    "style_it": "Neogotico / neorinascimentale",
+    "material_it": "Metallo fuso patinato con lumeggiature dorate, paralumi in tessuto",
+    "specs_it": [
+      {
+        "label": "Tipologia",
+        "value": "Coppia di applique a tre luci"
+      },
+      {
+        "label": "Stile",
+        "value": "Neogotico / neorinascimentale"
+      },
+      {
+        "label": "Materiale",
+        "value": "Metallo fuso patinato con lumeggiature dorate, paralumi in tessuto"
+      },
+      {
+        "label": "Decorazione",
+        "value": "Placca traforata con archetti trilobati, fogliami e medaglione; bracci a voluta d’acanto; coppe baccellate"
+      }
+    ],
+    "style_en": "Gothic Revival / Renaissance Revival",
+    "style_fr": "Néogothique / néo-Renaissance",
+    "material_en": "Patinated cast metal with gilt highlights, fabric shades",
+    "material_fr": "Métal fondu patiné rehaussé de dorure, abat-jour en tissu",
+    "specs_en": [
+      {
+        "label": "Type",
+        "value": "Pair of three-light wall sconces"
+      },
+      {
+        "label": "Style",
+        "value": "Gothic Revival / Renaissance Revival"
+      },
+      {
+        "label": "Material",
+        "value": "Patinated cast metal with gilt highlights, fabric shades"
+      },
+      {
+        "label": "Decoration",
+        "value": "Pierced backplate with trefoil arches, foliage and medallion; acanthus scroll arms; gadrooned cups"
+      }
+    ],
+    "specs_fr": [
+      {
+        "label": "Typologie",
+        "value": "Paire d’appliques à trois lumières"
+      },
+      {
+        "label": "Style",
+        "value": "Néogothique / néo-Renaissance"
+      },
+      {
+        "label": "Matériau",
+        "value": "Métal fondu patiné rehaussé de dorure, abat-jour en tissu"
+      },
+      {
+        "label": "Décor",
+        "value": "Platine ajourée à arcatures trilobées, feuillages et médaillon ; bras en volute d’acanthe ; coupelles godronnées"
+      }
+    ]
   }
 }
