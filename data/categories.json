@@ -16,7 +16,8 @@
     "prints_works_on_paper",
     "decorative_objects",
     "desk_objects",
-    "sculptures"
+    "sculptures",
+    "luxury_fashion"
   ],
   "images": {
     "furniture": "assets/images/A121/A121-01.webp",
@@ -35,6 +36,7 @@
     "prints_works_on_paper": "assets/images/A092/A092-01.webp",
     "decorative_objects": "assets/images/A076/A076-01.webp",
     "desk_objects": "assets/images/A113/A113-01.webp",
-    "sculptures": "assets/images/A095/A095-01.webp"
+    "sculptures": "assets/images/A095/A095-01.webp",
+    "luxury_fashion": "assets/images/A214/A214-01.webp"
   }
 }
